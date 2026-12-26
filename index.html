@@ -1,0 +1,907 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#420713">
+<title>دعوة خاصة لك</title>
+<meta name="description" content="أفراح عائلة المرحوم الشيخ أحمد خليل">
+<link rel="canonical" href="https://sh3ban114-pixel.github.io/um-taher/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_SA">
+<meta property="og:title" content="دعوة خاصة لك">
+<meta property="og:description" content="أفراح عائلة المرحوم الشيخ أحمد خليل">
+<meta property="og:site_name" content="دعوة خاصة لك">
+<meta property="og:url" content="https://sh3ban114-pixel.github.io/um-taher/">
+<meta property="og:image" content="https://sh3ban114-pixel.github.io/um-taher/assets/share-invitation.jpg">
+<meta property="og:image:secure_url" content="https://sh3ban114-pixel.github.io/um-taher/assets/share-invitation.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ظرف الدعوة الأبيض المزخرف بختم عنابي">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="دعوة خاصة لك">
+<meta name="twitter:description" content="أفراح عائلة المرحوم الشيخ أحمد خليل">
+<meta name="twitter:image" content="https://sh3ban114-pixel.github.io/um-taher/assets/share-invitation.jpg">
+<meta name="twitter:image:alt" content="ظرف الدعوة الأبيض المزخرف بختم عنابي">
+<link rel="preload" as="image" href="assets/envelope.webp">
+<link rel="preload" as="image" href="assets/invitation.webp">
+<link rel="preload" as="image" href="assets/details.webp">
+<link rel="preload" as="image" href="assets/swans.webp">
+<link rel="preload" as="image" href="assets/dove-flight.png">
+<link rel="preload" as="image" href="assets/couple-monogram.jpeg">
+<link rel="preload" href="assets/wedding-calligraphy.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="assets/host-bold.ttf" as="font" type="font/ttf" crossorigin>
+<style>
+@font-face{font-family:Kufi;src:url('assets/interface.ttf') format('truetype');font-display:swap}
+:root{color-scheme:light;--wine:#580b23;--ivory:#fff8e9;--cinema:cubic-bezier(.22,.75,.2,1)}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;overflow:hidden;background:#31040e}
+body{font-family:Thmanyah,Kufi,Tahoma,sans-serif;overscroll-behavior:none;-webkit-tap-highlight-color:transparent}
+button{font:inherit;cursor:pointer;touch-action:manipulation}
+button:focus-visible{outline:2px solid #c8a77f;outline-offset:5px}
+.app{position:relative;isolation:isolate;width:100%;height:100svh;height:100dvh;min-height:300px;overflow:clip}
+.screen{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:max(58px,calc(env(safe-area-inset-top) + 44px)) 9px max(14px,env(safe-area-inset-bottom));opacity:0;visibility:hidden;pointer-events:none;transform:scale(1.02);transition:opacity 1.1s ease,transform 1.3s var(--cinema),visibility 0s 1.3s;overflow:clip}
+.screen.active{z-index:2;opacity:1;visibility:visible;pointer-events:auto;transform:none;transition-delay:0s}
+.screen.leaving{opacity:0;transform:scale(1.035);pointer-events:none;transition-delay:0s,0s,1.3s}
+.dark{background:#31040e url('assets/burgundy-background.webp') center/cover no-repeat}
+.white{background:#fdfcfa url('assets/white-background.webp') center/cover no-repeat}
+.sound{position:absolute;top:max(12px,env(safe-area-inset-top));left:12px;z-index:30;border:1px solid #ffffff80;background:#350411b3;color:#fff;border-radius:100px;min-height:41px;padding:6px 13px;font-size:.8rem;display:flex;align-items:center;gap:7px;backdrop-filter:blur(7px)}
+.sound::before{content:'◖))';font-size:1rem;line-height:1;letter-spacing:-2px;direction:ltr}
+.sound[aria-pressed='false']::before{content:'◖×';letter-spacing:0}
+.open-btn,.nav-btn{position:relative;flex:none;min-height:44px;min-width:145px;border:1px solid #650b28;background:#650b28;color:white;border-radius:999px;padding:9px 18px;font-size:.92rem;transition:transform .25s,opacity .4s,background .25s;z-index:6}
+.open-btn{margin-top:8px;padding:13px 25px;font-size:1.08rem;background:#46081aad;border-color:#fffaf0a8;box-shadow:0 12px 25px #20000b44;min-width:160px}
+.open-btn:hover,.nav-btn:hover{background:#7f183a;transform:translateY(-2px)}
+.active .nav-btn{animation:button-in .85s 1s ease both}
+.active .card-nav{animation:button-in .9s 2s ease both}
+@keyframes button-in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+/* Perspective camera: the real envelope is layered and opened, then the camera travels forward through it. */
+.envelope-group{width:min(94vw,700px);position:relative;perspective:1350px;perspective-origin:50% 47%;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:5;transform-style:preserve-3d;animation:envelope-enter 1.65s .12s var(--cinema) both}
+.envelope-stage{position:relative;width:100%;aspect-ratio:4/3;transform-style:preserve-3d;transform-origin:50% 53%;will-change:transform}
+.piece{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block;user-select:none;-webkit-user-drag:none;pointer-events:none}
+.whole{z-index:5;filter:drop-shadow(0 17px 22px #0004);transition:opacity .25s ease}
+.front{z-index:3;opacity:0;clip-path:polygon(3.8% 30%,13% 38%,27% 49%,38% 58%,43% 63%,43% 68%,50% 73.5%,57% 68%,57% 63%,62% 58%,73% 49%,87% 38%,96.2% 30%,100% 100%,0 100%);transform-origin:center 75%}
+.flap{z-index:4;opacity:0;clip-path:polygon(0 0,100% 0,97.3% 10%,96% 25%,87% 38%,73% 49%,62% 58%,57% 63%,57% 68%,50% 73.5%,43% 68%,43% 63%,38% 58%,27% 49%,13% 38%,4% 25%,2.7% 10%);transform-origin:50% 10%;transform-style:preserve-3d;backface-visibility:visible;will-change:transform}
+.extract{position:absolute;z-index:2;width:56%;height:auto;left:50%;top:18%;opacity:0;transform:translateX(-50%) translateY(24%) scale(.72);box-shadow:0 9px 38px #16000966;pointer-events:none;will-change:transform,opacity}
+.opening .whole{opacity:0;transition-delay:.25s}
+.opening .front,.opening .flap{opacity:1}
+.opening .flap{animation:flap-up 2.5s .25s cubic-bezier(.42,0,.15,1) both}
+.opening .extract{animation:card-withdraw 4.6s 1s cubic-bezier(.32,.06,.2,1) both}
+.opening .front{animation:front-lower 2.5s 2.95s cubic-bezier(.32,.03,.2,1) both}
+.opening .open-btn{opacity:0;transform:translateY(8px);pointer-events:none}
+.opening .envelope-stage{animation:camera-dolly 5.9s cubic-bezier(.43,.01,.24,1) both}
+@keyframes envelope-enter{from{opacity:0;transform:translateY(28px) scale(.93) rotateX(5deg)}to{opacity:1;transform:none}}
+@keyframes flap-up{0%{transform:rotateX(0);opacity:1}64%{transform:rotateX(-134deg);opacity:1}100%{transform:rotateX(-164deg);opacity:.91}}
+@keyframes card-withdraw{0%{opacity:0;transform:translateX(-50%) translateY(30%) translateZ(-30px) scale(.72)}17%{opacity:1;transform:translateX(-50%) translateY(17%) translateZ(-10px) scale(.76)}46%{opacity:1;transform:translateX(-50%) translateY(-35%) translateZ(20px) scale(.91)}78%{transform:translateX(-50%) translateY(-15%) translateZ(46px) scale(1.02)}100%{opacity:1;transform:translateX(-50%) translateY(-12%) translateZ(80px) scale(1.12)}}
+@keyframes front-lower{0%{transform:none;opacity:1}100%{transform:translate3d(0,48%,105px) rotateX(16deg) scale(.95);opacity:0}}
+@keyframes camera-dolly{0%{transform:translateZ(0) scale(1) rotateX(0)}32%{transform:translateZ(12px) scale(1.015) rotateX(-1deg)}57%{transform:translateZ(110px) scale(1.09) rotateX(0)}79%{transform:translateZ(300px) scale(1.32)}100%{transform:translateZ(630px) scale(1.75)}}
+.seal-light{position:absolute;z-index:8;inset:0;pointer-events:none;opacity:0;background:radial-gradient(ellipse at 50% 58%,#fffcf0 0%,#fff1cedc 2%,#ffc57576 7%,#f5b05b26 18%,transparent 41%);mix-blend-mode:screen}
+.seal-light::before,.seal-light::after{content:'';position:absolute;left:50%;top:58%;transform:translate(-50%,-50%) rotate(-10deg);width:90%;height:1px;background:linear-gradient(90deg,transparent,#fff6d38c,#fffef9,#fff6d38c,transparent);box-shadow:0 0 18px 2px #f9cc7d66}
+.seal-light::after{width:46%;transform:translate(-50%,-50%) rotate(82deg)}
+.opening .seal-light{animation:seal-bloom 4s .1s ease both}
+@keyframes seal-bloom{0%,100%{opacity:0;transform:scale(.45)}34%{opacity:.57;transform:scale(.98)}55%{opacity:.83;transform:scale(1.08)}78%{opacity:.22;transform:scale(1.36)}}
+.cinema-light{position:absolute;inset:0;z-index:18;pointer-events:none;opacity:0;background:radial-gradient(ellipse at 50% 51%,#fffcf3 0%,#fff5e0ed 20%,#f2d1a9b3 52%,#c98d6a18 90%);mix-blend-mode:screen}
+.cinema-light.play{animation:dolly-light 2.85s cubic-bezier(.4,.03,.24,1) both}
+@keyframes dolly-light{0%{opacity:0;transform:scale(.4)}33%{opacity:.84;transform:scale(1.1)}47%{opacity:.89;transform:scale(1.57)}70%{opacity:.42;transform:scale(2)}100%{opacity:0;transform:scale(2.6)}}
+.cover-haze,.ambient{position:absolute;inset:-15%;pointer-events:none;z-index:1;background:radial-gradient(ellipse at 28% 25%,#d19e752a,transparent 25%),radial-gradient(ellipse at 74% 68%,#94415e24,transparent 39%);mix-blend-mode:screen;opacity:.64}
+.active .ambient,.active .cover-haze{animation:haze-drift 14s ease-in-out infinite alternate}
+.opening-scene .cover-haze{animation:haze-push 5.9s var(--cinema) both}
+@keyframes haze-drift{0%{transform:translate3d(-3%,1%,0) scale(1);opacity:.45}100%{transform:translate3d(4%,-3%,0) scale(1.17);opacity:.83}}
+@keyframes haze-push{0%{transform:scale(1);opacity:.5}100%{transform:scale(2.15);opacity:1}}
+/* Separate generated flying doves. A four-pose sprite provides a real wing-cycle rather than moving a swan into the sky. */
+.flock{position:absolute;inset:0;z-index:3;pointer-events:none;perspective:950px;perspective-origin:50% 12%;direction:ltr;overflow:clip}
+.flight{position:absolute;left:-16%;top:var(--top);width:var(--size);aspect-ratio:543/724;opacity:0;transform-style:preserve-3d;will-change:transform,opacity}
+.dove{width:100%;height:100%;background:url('assets/dove-flight.png') 0% 50%/400% 100% no-repeat;transform:scaleX(var(--face,1));filter:drop-shadow(0 2px 4px #4b0b1e38);animation:wings .68s steps(1,end) infinite;animation-delay:var(--wing-delay,0s)}
+@keyframes wings{0%{background-position:0% 50%}25%{background-position:33.3333% 50%}50%{background-position:66.6667% 50%}75%{background-position:100% 50%}100%{background-position:0% 50%}}
+.active .flight{animation:dove-cross var(--trip) var(--wait) linear infinite}
+.flight.reverse{left:106%;--face:-1}
+.active .flight.reverse{animation-name:dove-cross-reverse}
+.cover .flight{animation-play-state:paused}
+.cover.opening-scene .flight{animation-play-state:running}
+@keyframes dove-cross{0%{opacity:0;transform:translate3d(0,0,-160px) rotateZ(-10deg) scale(.74)}9%{opacity:.84}30%{transform:translate3d(43vw,-10px,-60px) rotateZ(6deg) scale(.93)}53%{transform:translate3d(72vw,12px,10px) rotateZ(-4deg) scale(1.04)}76%{transform:translate3d(106vw,-14px,55px) rotateZ(-7deg) scale(1.06);opacity:.87}100%{opacity:0;transform:translate3d(140vw,-45px,85px) rotateZ(-13deg) scale(1.13)}}
+@keyframes dove-cross-reverse{0%{opacity:0;transform:translate3d(0,6px,-180px) rotateZ(9deg) scale(.7)}11%{opacity:.72}31%{transform:translate3d(-45vw,-7px,-85px) rotateZ(4deg) scale(.82)}54%{transform:translate3d(-75vw,12px,5px) rotateZ(-5deg) scale(.99)}77%{opacity:.8;transform:translate3d(-109vw,-17px,35px) rotateZ(5deg) scale(1.04)}100%{opacity:0;transform:translate3d(-140vw,-34px,70px) rotateZ(12deg) scale(1.08)}}
+/* All invitation and ceremony lettering remains the supplied cards, revealed with restrained depth and light. */
+.card-area{position:relative;flex:1;min-height:0;width:100%;display:flex;align-items:center;justify-content:center;container-type:size;perspective:1050px;z-index:5}
+.card-wrap{position:relative;isolation:isolate;flex:none;aspect-ratio:1458/2048;width:min(100cqw,calc(100cqh * .711914),650px);max-height:100%;filter:drop-shadow(0 16px 22px #3d00152d);will-change:opacity,transform}
+.card-wrap .original-card{width:100%;height:100%;display:block;user-select:none;-webkit-user-drag:none;object-fit:contain}
+.active .card-wrap{animation:card-arrival 2.05s var(--cinema) both}
+@keyframes card-arrival{0%{opacity:.13;transform:translateZ(185px) translateY(12px) rotateX(3deg) scale(1.07);filter:drop-shadow(0 18px 35px #3d00152d) blur(6px)}52%{opacity:1}100%{opacity:1;transform:none;filter:drop-shadow(0 16px 22px #3d00152d)}}
+.leaving .card-wrap,.leaving .detail-card{animation:card-exit 1.05s ease both}
+@keyframes card-exit{0%{opacity:1;transform:none}100%{opacity:0;transform:translateZ(75px) translateY(-20px) scale(1.01);filter:blur(4px)}}
+.text-reveal{position:absolute;inset:0;pointer-events:none}
+.text-reveal .paper-mask{position:absolute;left:var(--l);right:var(--r);top:var(--t);bottom:var(--b);background:var(--paper,#f2eeeb);box-shadow:0 0 5px 3px var(--paper,#f2eeeb);border-radius:4px;opacity:0}
+.text-reveal .ink{position:absolute;inset:0;width:100%;height:100%;clip-path:inset(var(--t) var(--r) var(--b) var(--l));opacity:0}
+.active .text-reveal .paper-mask{animation:unmask .40s calc(var(--delay) + .72s) ease both}
+.active .text-reveal .ink{animation:ink-in .81s var(--delay) var(--cinema) both}
+.leaving .text-reveal .paper-mask{animation:mask-out .5s var(--out-delay) ease both}
+@keyframes unmask{from{opacity:1}to{opacity:0}}
+@keyframes ink-in{from{opacity:0;transform:translateY(9px);filter:blur(2px)}to{opacity:1;transform:none;filter:none}}
+@keyframes mask-out{from{opacity:0}to{opacity:1}}
+.card-sheen{position:absolute;inset:0;overflow:hidden;pointer-events:none;mix-blend-mode:screen;z-index:3}
+.card-sheen::before{content:'';position:absolute;top:-30%;bottom:-30%;width:38%;background:linear-gradient(90deg,transparent,#fff9da14,#fffde861,#fff9da14,transparent);transform:translateX(-170%) rotate(18deg);opacity:0}
+.active .card-sheen::before{animation:card-glimmer 2.15s 2.4s ease both}
+@keyframes card-glimmer{0%{opacity:0;transform:translateX(340%) rotate(18deg)}28%{opacity:1}100%{opacity:0;transform:translateX(-350%) rotate(18deg)}}
+/* Original swan imagery: individual planes, soft water reflections, and horizontal gliding with depth. */
+.lake{position:relative;flex:none;z-index:4;direction:ltr;perspective:580px;perspective-origin:50% 72%;width:min(73vw,280px,calc(13vh * 2));height:clamp(90px,13vh,130px);pointer-events:none;overflow:visible;isolation:isolate}
+.lake-white{mix-blend-mode:multiply}
+.ripples{position:absolute;inset:auto 4% 0;height:32%;pointer-events:none;background:radial-gradient(ellipse at 50% 48%,#92745d27,transparent 67%);opacity:.75;filter:blur(1px)}
+.ripples::before,.ripples::after{content:'';position:absolute;inset:18% 5%;border-radius:50%;border:1px solid #ac806e47;transform:scale(.7);opacity:0;animation:ripple 4.8s ease-out infinite}
+.ripples::after{animation-delay:2.4s}
+@keyframes ripple{0%{opacity:0;transform:scale(.58,.56)}23%{opacity:.7}100%{opacity:0;transform:scale(1.37,1.3)}}
+.swan-track{position:absolute;bottom:22%;width:50%;aspect-ratio:724/550;transform-style:preserve-3d;will-change:transform,opacity;opacity:0;direction:ltr}
+.swan-track.left{left:0;--from:-30vw;--drift:-5px;--yaw:-9deg;--tilt:-1.4deg}
+.swan-track.right{right:0;--from:30vw;--drift:5px;--yaw:9deg;--tilt:1.4deg}
+.swan-hull{position:absolute;inset:0;transform-style:preserve-3d;will-change:transform}
+.bird{position:absolute;inset:0;overflow:hidden;pointer-events:none;direction:ltr}
+.bird img{position:absolute;top:-46.4%;width:200%;height:auto;max-width:none;user-select:none;-webkit-user-drag:none}
+.bird.left img{left:0}
+.bird.right img{right:0}
+.swans-fallback .detail-lake .bird.left img{clip-path:polygon(1.5% 51.4%,10% 55%,8% 50%,14% 50%,10% 43%,14% 38%,24% 35.5%,34% 37%,39% 44%,35% 36%,34.5% 32%,36.5% 26%,41.5% 23.5%,46% 25%,49% 31%,48.4% 37%,49.5% 41%,48% 41%,43% 34%,40% 32%,39% 35%,42% 43%,47% 51%,50% 61%,50% 67%,47% 70%,31% 71%,17% 69.5%,9% 65%,3% 59%)}
+.bird.reflection{top:92%;bottom:auto;height:100%;transform-origin:center top;transform:translateY(38%) scaleY(-.38);opacity:.28;filter:blur(1.2px);mask-image:linear-gradient(to bottom,transparent 0%,#0008 42%,#000 100%);z-index:-1}
+.lake-white .bird.reflection{opacity:.2}
+.active .lake-white .swan-track{animation:swan-approach 3.4s .7s var(--cinema) both,swan-water 7.5s 4.1s ease-in-out infinite}
+.active .lake-white .swan-track.right{animation-delay:1s,4.4s}
+.active .swan-hull{animation:swan-bob 4.8s 2.3s ease-in-out infinite}
+.active .swan-track.right .swan-hull{animation-delay:2.7s}
+@keyframes swan-approach{0%{opacity:0;transform:translate3d(var(--from),0,-190px) rotateY(var(--yaw)) scale(.78)}30%{opacity:.94}73%{transform:translate3d(0,-4px,14px) rotateY(0deg) scale(1.025)}100%{opacity:1;transform:none}}
+@keyframes swan-water{0%,100%{transform:translate3d(0,0,0) rotateY(0deg)}48%{transform:translate3d(var(--drift),-2px,-22px) rotateY(var(--yaw)) scale(.99)}74%{transform:translate3d(0,0,8px) rotateY(0) scale(1.012)}}
+@keyframes swan-bob{0%,100%{transform:translateY(0) rotateZ(0)}50%{transform:translateY(-3px) rotateZ(var(--tilt,1deg))}}
+/* The details have their own lake scene: one swan sweeps across the foreground with changing camera distance. */
+.details-screen{background-image:linear-gradient(180deg,#2b020b42,#35071338 60%,#21020b78),url('assets/burgundy-background.webp');gap:3px}
+.detail-card{display:block;width:auto;max-width:min(100%,650px);height:auto;max-height:100%;object-fit:contain;user-select:none;-webkit-user-drag:none;filter:drop-shadow(0 17px 28px #12000677);will-change:opacity,transform}
+.active .detail-card{animation:detail-arrival 2.35s var(--cinema) both}
+@keyframes detail-arrival{0%{opacity:0;transform:translateZ(-155px) translateY(37px) rotateY(-5deg);filter:drop-shadow(0 17px 28px #12000677) blur(5px)}55%{opacity:1}100%{opacity:1;transform:none;filter:drop-shadow(0 17px 28px #12000677)}}
+.detail-lake{width:min(92vw,490px);height:clamp(90px,13vh,130px);overflow:clip;perspective:600px}
+.detail-lake .ripples{inset:auto 1% 0;height:43%;background:radial-gradient(ellipse at 50% 48%,#e4b48b45 0%,#c2725c15 43%,transparent 69%);filter:blur(.7px)}
+.detail-lake .ripples::before,.detail-lake .ripples::after{border-color:#f5d2ab70;animation-duration:6.8s}
+.detail-lake .ripples::after{animation-delay:3.4s}
+.detail-lake .swan-track{width:min(142px,calc(13vh * .91),28vw);left:0;bottom:23%;filter:drop-shadow(0 5px 10px #100004b0);--tilt:1.8deg;opacity:0}
+.detail-lake .bird.reflection{opacity:.3;filter:blur(1.8px)}
+.active .detail-lake .swan-track{animation:lake-traverse 15s .65s cubic-bezier(.42,.02,.25,1) infinite}
+@keyframes lake-traverse{
+  0%{opacity:0;transform:translate3d(-70%,-1px,-170px) rotateY(-13deg) scale(.72)}
+  12%{opacity:1;transform:translate3d(15%,-5px,-110px) rotateY(-10deg) scale(.82)}
+  36%{opacity:1;transform:translate3d(calc(var(--lake-width, 320px) * .36),1px,13px) rotateY(3deg) scale(.97)}
+  61%{opacity:.97;transform:translate3d(calc(var(--lake-width, 320px) * .63),1px,34px) rotateY(8deg) scale(1.025)}
+  81%{opacity:.74;transform:translate3d(calc(var(--lake-width, 320px) * .99),-2px,5px) rotateY(12deg) scale(.91)}
+  100%{opacity:0;transform:translate3d(calc(var(--lake-width, 320px) * 1.35),-8px,-140px) rotateY(18deg) scale(.73)}
+}
+.details-nav{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;flex:none;z-index:6}
+.details-nav .nav-btn{min-width:120px;background:#32000d8c;border-color:#ffffff8c}
+/* Floating warm light, layered parallax particles and subtle glow in both scenes. */
+.sparkle{position:absolute;pointer-events:none;z-index:3;color:#fff8e6;text-shadow:0 0 13px #fff3ce;opacity:0;font-size:clamp(6px,2vw,12px);will-change:transform,opacity}
+.active .sparkle{animation:twinkle var(--duration) var(--delay) ease-in-out infinite}
+.white .sparkle{color:#b17943;text-shadow:0 0 12px #e8be81}
+@keyframes twinkle{0%,100%{opacity:.07;transform:translateY(10px) scale(.65)}50%{opacity:.65;transform:translateY(-10px) scale(1.11)}}
+.opening-scene .sparkle{animation:star-push 5.7s var(--open-delay) ease both}
+@keyframes star-push{0%{opacity:.1;transform:translate3d(0,10px,-100px) scale(.55)}30%{opacity:.65}72%{opacity:.9;transform:translate(var(--dx),-40px) scale(1.3)}100%{opacity:0;transform:translate(var(--dx2),-90px) scale(2.2)}}
+@media(min-width:760px){.lake-white{width:min(280px,calc(13vh * 2))}.detail-lake{--lake-width:450px}.flight{--size:clamp(44px,6vw,100px)}}
+@media(max-width:600px){.detail-lake{--lake-width:83vw}.lake-white{width:min(73vw,calc(13vh * 2))}.screen{padding-inline:7px}.flight{width:calc(var(--size) * .76)}}
+@media(max-height:640px){.screen{padding-top:51px;gap:4px}.envelope-group{width:min(92vw,540px)}.lake{height:68px}.lake-white{width:130px}.detail-lake .swan-track{width:63px}.detail-lake{height:68px}.nav-btn{min-height:40px;padding-block:7px}.open-btn{margin-top:0}}
+@media(min-width:740px) and (max-height:720px){.envelope-group{width:min(76vw,590px)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-delay:0ms!important;animation-iteration-count:1!important;transition-duration:.15s!important}.screen,.screen.leaving{transform:none}.flock,.cinema-light,.seal-light,.card-sheen,.text-reveal,.sparkle,.ripples::before,.ripples::after{display:none!important}.active .card-wrap,.active .detail-card,.active .swan-track,.active .swan-hull,.active .nav-btn{animation:none!important;opacity:1;transform:none}.detail-lake .swan-track{left:calc(50% - 55px)}}
+/* A special card emerges first, pauses clearly, and then the lens moves through it. */
+.teaser-card{aspect-ratio:1458/2048;display:grid;place-items:center;overflow:hidden;color:#650b28;background:#fcfaf4 url('assets/white-background.webp') center/cover no-repeat;border:1px solid #bfa69088;text-align:center;border-radius:2px;box-shadow:0 12px 40px #23000d66}
+.teaser-card::before{content:'';position:absolute;inset:5%;border:1px solid #a9746b55;pointer-events:none}
+.teaser-card .teaser-text{font-family:Thmanyah,Kufi,Tahoma,sans-serif;font-size:clamp(1.2rem,4.5vw,2.45rem);font-weight:500;line-height:1.6;text-shadow:0 1px 1px #fff;margin:0;white-space:nowrap}
+.opening .flap{animation:flap-up 2.35s .22s cubic-bezier(.42,0,.15,1) both}
+.opening .extract{animation:special-card-out 5.55s .9s cubic-bezier(.29,.08,.22,1) both}
+.opening .front{animation:front-lower 2.7s 3.55s cubic-bezier(.32,.03,.2,1) both}
+.opening .envelope-stage{animation:special-dolly 6.85s cubic-bezier(.43,.01,.24,1) both}
+@keyframes special-card-out{0%{opacity:0;transform:translateX(-50%) translateY(30%) translateZ(-30px) scale(.72)}17%{opacity:1;transform:translateX(-50%) translateY(17%) translateZ(-10px) scale(.76)}42%,62%{opacity:1;transform:translateX(-50%) translateY(-33%) translateZ(20px) scale(.94)}100%{opacity:1;transform:translateX(-50%) translateY(-12%) translateZ(80px) scale(1.13)}}
+@keyframes special-dolly{0%,22%{transform:translateZ(0) scale(1)}44%{transform:translateZ(30px) scale(1.03)}61%{transform:translateZ(100px) scale(1.08)}81%{transform:translateZ(335px) scale(1.32)}100%{transform:translateZ(680px) scale(1.76)}}
+/* Keep the flock in a dedicated top strip, visibly IN FRONT of the decorations but above the card text. */
+.flock{z-index:7;inset:0 0 auto;height:clamp(84px,14vh,146px);overflow:clip;perspective:900px;perspective-origin:50% 20%;pointer-events:none}
+.flight{top:var(--top,2px);width:var(--size);height:auto}
+.active .flight{animation:flock-cross var(--trip,10s) var(--wait,-1s) linear infinite}
+.active .flight.reverse{animation-name:flock-reverse}
+.cover .flight,.cover.opening-scene .flight{animation-play-state:running}
+.dove{filter:drop-shadow(0 3px 4px #3f051733) saturate(.84);animation-duration:.72s}
+.white .dove{filter:drop-shadow(0 3px 3px #731b2740) saturate(.75) contrast(1.07)}
+@keyframes flock-cross{
+  0%{opacity:0;transform:translate3d(0,8px,-125px) rotateZ(-8deg) scale(.78)}
+  9%{opacity:1}
+  24%{transform:translate3d(35vw,-5px,-50px) rotateZ(-4deg) scale(.95)}
+  49%{opacity:.98;transform:translate3d(72vw,5px,18px) rotateZ(3deg) scale(1.09)}
+  75%{transform:translate3d(108vw,-8px,35px) rotateZ(-4deg) scale(1.08);opacity:.98}
+  100%{opacity:0;transform:translate3d(142vw,-12px,60px) rotateZ(-12deg) scale(1.12)}
+}
+@keyframes flock-reverse{
+  0%{opacity:0;transform:translate3d(0,7px,-125px) rotateZ(8deg) scale(.78)}
+  10%{opacity:1}
+  24%{transform:translate3d(-36vw,-7px,-50px) rotateZ(4deg) scale(.95)}
+  49%{opacity:.98;transform:translate3d(-72vw,4px,18px) rotateZ(-3deg) scale(1.09)}
+  75%{transform:translate3d(-108vw,-8px,35px) rotateZ(4deg) scale(1.08);opacity:.98}
+  100%{opacity:0;transform:translate3d(-142vw,-12px,60px) rotateZ(12deg) scale(1.12)}
+}
+/* A small marble fountain stands behind the original swimming swan, with shimmering water and a warm reflection. */
+.detail-lake{height:clamp(115px,15.4vh,154px);width:min(96vw,535px);overflow:clip}
+.fountain-scene{position:absolute;z-index:1;bottom:10%;left:50%;height:94%;aspect-ratio:2/3;transform:translateX(-50%);opacity:0;filter:drop-shadow(0 8px 14px #13000679);pointer-events:none;isolation:isolate}
+.fountain-scene img{display:block;width:100%;height:100%;object-fit:contain}
+.active .fountain-scene{animation:fountain-reveal 2.65s .3s var(--cinema) both}
+@keyframes fountain-reveal{0%{opacity:0;transform:translateX(-50%) translateY(18px) scale(.84);filter:blur(3px) drop-shadow(0 8px 14px #13000679)}100%{opacity:1;transform:translateX(-50%);filter:drop-shadow(0 8px 14px #13000679)}}
+.fountain-scene::after{content:'';position:absolute;left:-30%;right:-30%;bottom:-7%;height:14%;background:radial-gradient(ellipse,#edc99452,transparent 70%);filter:blur(4px);animation:water-light 5s ease-in-out infinite}
+.water-stream{position:absolute;z-index:2;left:var(--x);top:var(--y);height:var(--h);width:1px;opacity:.78;background:repeating-linear-gradient(180deg,transparent 0px,transparent 4px,#ffefca 6px,#fff9e8 8px,transparent 11px,transparent 15px);background-size:1px 15px;animation:water-flow .95s var(--d,0s) linear infinite;filter:drop-shadow(0 0 2px #ffe8b3)}
+@keyframes water-flow{from{background-position-y:0}to{background-position-y:30px}}
+@keyframes water-light{0%,100%{opacity:.43;transform:scaleX(.85)}50%{opacity:.98;transform:scaleX(1.12)}}
+.detail-lake .swan-track{z-index:3;width:min(127px,calc(13vh * .91),27vw);bottom:17%}
+.detail-lake .ripples{z-index:2}
+.details-nav .nav-btn.primary{background:#fff1d9;color:#570b23;border-color:#fff1d9}
+/* Finish pages use the supplied papers and the original burgundy atmosphere, not a separate graphic template. */
+.finish-screen{gap:clamp(14px,3vh,28px);padding-inline:16px}
+.finish-content{width:min(93vw,610px);position:relative;isolation:isolate;text-align:center;z-index:5;display:flex;flex-direction:column;align-items:center;gap:12px}
+.finish-content h2{font-size:clamp(1.26rem,4.4vw,2rem);margin:0;font-weight:500;line-height:1.5}
+.finish-content p{margin:0;font-size:clamp(.95rem,3.4vw,1.2rem);line-height:1.85}
+.location-screen{color:#570b23}
+.location-content{gap:10px}
+.location-content .location-name{font-size:clamp(1.6rem,6.8vw,3.15rem);line-height:1.6;color:#670d2a;font-weight:500}
+.location-content .location-address{color:#765044}
+.location-pin{position:relative;width:55px;height:55px;border:1px solid #9e704a;border-radius:50%;display:grid;place-items:center;color:#9e704a;box-shadow:0 5px 20px #9e704a15;margin-bottom:8px}
+.location-pin::before{content:'';position:absolute;width:21px;height:21px;border:1.8px solid #9e704a;border-radius:50% 50% 50% 0;transform:rotate(-45deg) translate(1px,-1px);top:14px;left:16px}
+.location-pin::after{content:'';position:absolute;width:7px;height:7px;border:1.5px solid #9e704a;border-radius:50%;top:20px;left:23px}
+.location-map{min-height:50px;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;margin-top:8px;padding:12px 23px;color:#fff9ee;background:#650b28;border:1px solid #650b28;border-radius:999px;font-size:1rem;box-shadow:0 7px 20px #570b2322}
+.location-map:hover,.location-map:focus-visible{background:#86193e;color:#fff}
+.finish-nav{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;z-index:8}
+.location-screen .secondary{background:#fff9f2aa;color:#650b28;border-color:#650b2870}
+.countdown-screen{color:#fff7e8;background-image:radial-gradient(ellipse at 50% 43%,#9a526539 0,transparent 59%),linear-gradient(180deg,#2b030f18,#300409cc 75%),url('assets/burgundy-background.webp')}
+.countdown-content{gap:16px}
+.countdown-content::before{content:'';position:absolute;inset:-15% -8%;background:radial-gradient(ellipse at 50% 52%,#bf895522 0,transparent 64%);z-index:-1;pointer-events:none}
+.countdown-content h2{color:#fff7df}
+.countdown-content .countdown-date{color:#e6c9a5;font-size:clamp(.86rem,3.5vw,1.05rem)}
+.countdown-grid{direction:rtl;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(2px,1.5vw,14px);width:min(94vw,545px);margin:10px auto 0}
+.countdown-unit{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:0;gap:5px;padding:8px 3px 12px;position:relative}
+.countdown-unit:not(:last-child)::after{content:'';position:absolute;left:0;top:18%;bottom:11%;width:1px;background:linear-gradient(180deg,transparent,#ddb47c44,transparent)}
+.countdown-number{font-family:Georgia,'Times New Roman',serif;font-weight:400;font-variant-numeric:tabular-nums;font-feature-settings:'tnum' 1;direction:ltr;font-size:clamp(2.6rem,12vw,5.6rem);line-height:1;letter-spacing:-.04em;color:#eec68f;background:linear-gradient(165deg,#fff5d6 8%,#e6bb7d 32%,#b87b38 56%,#ffe4a8 73%,#c49050 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 12px #f3ca7f38);white-space:nowrap}
+.countdown-number.tick{animation:digit-tick .42s ease-out}
+@keyframes digit-tick{from{transform:translateY(3px);opacity:.68}to{transform:none;opacity:1}}
+.countdown-label{font-size:clamp(.77rem,3.1vw,1rem);color:#f4e6cc}
+.countdown-line{height:1px;width:min(58vw,260px);background:linear-gradient(90deg,transparent,#cfa874,transparent);margin:4px 0 0}
+.countdown-screen .nav-btn{background:#fff0d9;color:#650b28;border-color:#fff0d9}
+.countdown-screen .secondary{background:#30000c7d;color:#fdf0db;border-color:#e4c59d88}
+.active .finish-content{animation:finish-reveal 1.65s var(--cinema) both}
+.active .countdown-unit{animation:gold-reveal 1.5s calc(var(--i) * .14s + .35s) var(--cinema) both}
+@keyframes finish-reveal{from{opacity:0;transform:translateY(25px) scale(.965);filter:blur(4px)}to{opacity:1;transform:none;filter:none}}
+@keyframes gold-reveal{from{opacity:0;transform:translateY(18px) scale(.9);filter:blur(2px)}to{opacity:1;transform:none;filter:none}}
+@media(max-width:600px){
+  .flock{height:83px}
+  .flight{width:calc(var(--size) * .86)}
+  .flock .flight:nth-child(1){top:-9px}
+  .flock .flight:nth-child(2){top:10px}
+  .flock .flight:nth-child(3){top:0}
+  .detail-lake{height:clamp(107px,15vh,141px)}
+  .fountain-scene{height:86%;bottom:14%}
+  .detail-lake .swan-track{width:min(110px,calc(13vh * .91),28vw)}
+  .details-nav .nav-btn{min-width:100px;font-size:.84rem;padding-inline:12px}
+  .countdown-grid{width:min(96vw,545px)}
+}
+@media(max-height:640px){.detail-lake{height:76px}.fountain-scene{height:92%}.detail-lake .swan-track{width:64px}.finish-screen{gap:10px}.finish-content{gap:8px}.countdown-content{gap:8px}.countdown-number{font-size:clamp(2.4rem,10vh,4rem)}.countdown-grid{margin:1px auto}.flock{height:67px}}
+@media(prefers-reduced-motion:reduce){.active .fountain-scene,.active .finish-content,.active .countdown-unit,.countdown-number.tick{animation:none!important;opacity:1;filter:none;transform:none}.active .fountain-scene{transform:translateX(-50%)}.water-stream{animation:none!important}.teaser-card{display:none}}
+
+/* Continuous envelope pocket: the inner paper lining is behind the moving sheet and the original folded flap. */
+.envelope-stage{transform-origin:50% 15%;isolation:auto}
+.envelope-back{position:absolute;left:4.45%;right:4.45%;top:10.95%;bottom:9.45%;z-index:1;opacity:0;border-radius:2px 2px 4px 4px;transform:translateZ(-1px);background:linear-gradient(180deg,#3f051b35 0%,#ffffff16 14%,#f4ece445 43%,#e3d6ce55 100%),url('assets/white-background.webp') center/cover no-repeat;box-shadow:inset 0 1px 2px #39292a3d,inset 0 15px 30px #3f051b20,0 10px 24px #10000455;transition:opacity .22s ease}
+.envelope-back::before{content:'';position:absolute;left:0;right:0;height:2px;top:0;background:linear-gradient(90deg,#b9aa9c77,#d4cabe,#b9aa9c77);box-shadow:0 1px 4px #52331e55}
+.opening .envelope-back{opacity:1}
+.paper-feed{position:absolute;inset:0;z-index:2;transform:translateZ(1px);clip-path:inset(-160% 4.4% 9.5% 4.4%);pointer-events:none;opacity:0}
+.opening .paper-feed{opacity:1}
+.paper-feed .extract{top:11%;width:56%;opacity:0;transform:translateX(-50%) translateY(82%) scale(.94);box-shadow:0 8px 22px #39112422}
+.opening .paper-feed .extract{animation:printer-feed 5.35s 1.05s linear both}
+.opening .whole{opacity:0;transition-delay:.15s}
+.opening .front{animation:none;opacity:1;transform:translateZ(3px)}
+.flap{transform-origin:50% 10.95%;backface-visibility:visible}
+.opening .flap{animation:hinged-flap-open 2.15s .12s cubic-bezier(.4,0,.18,1) both}
+.opening .envelope-stage{animation:paper-camera 6.8s cubic-bezier(.39,.03,.24,1) both}
+@keyframes hinged-flap-open{
+  0%{transform:translateZ(4px) rotateX(0deg);opacity:1}
+  42%{transform:translateZ(4px) rotateX(-91deg);opacity:1}
+  100%{transform:translateZ(4px) rotateX(-154deg);opacity:1}
+}
+/* A single movement — no independent motion of the front pocket — feeds the sheet continuously out of its opening. */
+@keyframes printer-feed{
+  0%{opacity:0;transform:translateX(-50%) translateY(82%) scale(.94)}
+  9%{opacity:1;transform:translateX(-50%) translateY(75%) scale(.94)}
+  35%{opacity:1;transform:translateX(-50%) translateY(22%) scale(.94)}
+  61%{opacity:1;transform:translateX(-50%) translateY(-35%) scale(.94)}
+  76%,100%{opacity:1;transform:translateX(-50%) translateY(-57%) scale(.94)}
+}
+@keyframes paper-camera{
+  0%,43%{transform:translate3d(0,0,0) scale(1)}
+  60%{transform:translate3d(0,5%,64px) scale(1.035)}
+  79%{transform:translate3d(0,13%,280px) scale(1.18)}
+  100%{transform:translate3d(0,24%,645px) scale(1.55)}
+}
+.teaser-card .teaser-text{font-size:clamp(1.24rem,4.7vw,2.45rem)}
+/* Venue and countdown share one screen; no scroll or extra transition is required. */
+.final-screen{gap:clamp(10px,2.2vh,22px);padding:max(90px,15vh) 14px max(16px,env(safe-area-inset-bottom));color:#fff7e8}
+.final-content{gap:clamp(9px,1.7vh,17px);max-width:590px}
+.final-location{display:flex;flex-direction:column;align-items:center;gap:6px;width:100%}
+.final-location h2{color:#e9cba3;font-size:clamp(1.02rem,3.8vw,1.4rem)}
+.final-location .location-name{font-size:clamp(1.6rem,6.1vw,2.6rem);color:#fff4dd;line-height:1.6}
+.final-location .location-address{font-size:clamp(.86rem,3.45vw,1rem);color:#e5c9aa;line-height:1.65}
+.final-location .location-pin{width:44px;height:44px;margin-bottom:3px;color:#e6bb7d;border-color:#e6bb7db0;box-shadow:0 0 23px #dab27b1d}
+.final-location .location-pin::before{top:11px;left:12px;width:17px;height:17px;border-color:#e6bb7d}
+.final-location .location-pin::after{top:16px;left:17px;width:6px;height:6px;border-color:#e6bb7d}
+.final-location .location-map{min-height:44px;padding:9px 23px;background:linear-gradient(135deg,#fff0d7,#d7ad70);border:1px solid #f1d5a5;color:#4d1020;box-shadow:0 7px 24px #17000955;margin-top:8px;font-size:.94rem}
+.final-location .location-map:hover{background:#ffe9c6;color:#4d1020}
+.final-divider{height:1px;width:min(72vw,345px);background:linear-gradient(90deg,transparent,#d9b0778f,transparent);margin:clamp(4px,1.1vh,12px) 0 0}
+.final-clock{display:flex;flex-direction:column;align-items:center;width:100%;gap:4px}
+.final-clock h2{font-size:clamp(1.08rem,4.2vw,1.65rem);font-weight:400;color:#fff5df}
+.final-clock .countdown-date{color:#e7cba5;font-size:clamp(.79rem,3.2vw,.98rem);line-height:1.7}
+.final-clock .countdown-grid{width:min(92vw,540px);margin:7px 0 0}
+.final-clock .countdown-number{font-size:clamp(2.5rem,11.5vw,4.6rem)}
+.final-clock .countdown-label{font-size:clamp(.76rem,3.2vw,.94rem)}
+.final-clock .countdown-unit{padding:8px 2px 7px}
+.final-screen .finish-nav{gap:9px}
+.final-screen .finish-nav .nav-btn{font-size:.86rem;min-width:128px;min-height:43px}
+.final-screen .finish-nav .nav-btn:not(.secondary){background:#fff0d9;color:#650b28;border-color:#fff0d9}
+.final-screen .finish-nav .secondary{background:#30000c7d;color:#fdf0db;border-color:#e4c59d88}
+@media(max-width:600px){.final-content{gap:12px}.final-screen{padding-top:clamp(89px,13vh,120px);gap:18px}.final-location .location-name{font-size:1.62rem}.final-location .location-address{font-size:.88rem}.final-clock .countdown-grid{width:min(94vw,540px)}}
+@media(max-height:640px){.final-screen{padding-top:67px;padding-bottom:10px;gap:7px}.final-content{gap:7px}.final-location{gap:3px}.final-location .location-pin{width:35px;height:35px;margin:0}.final-location .location-pin::before{top:9px;left:9px;width:14px;height:14px}.final-location .location-pin::after{top:13px;left:13px;width:5px;height:5px}.final-location .location-name{font-size:1.24rem}.final-location .location-address{font-size:.79rem}.final-location .location-map{min-height:39px;margin-top:3px;padding:7px 16px;font-size:.85rem}.final-clock h2{font-size:1.13rem}.final-clock .countdown-date{font-size:.75rem}.final-clock .countdown-number{font-size:clamp(2rem,8.7vh,3.7rem)}.final-clock .countdown-unit{padding:2px 2px 3px}.final-clock .countdown-grid{margin:2px 0 0}.final-screen .finish-nav .nav-btn{min-height:38px;font-size:.8rem}.final-divider{margin:1px 0}}
+@media(prefers-reduced-motion:reduce){.paper-feed{display:none!important}}
+
+/* No artificial strip clips a wing: all four sprite poses have room to render at their full height. */
+.flock{height:150px;overflow:visible}
+.flock .flight:nth-child(1){top:13px}
+.flock .flight:nth-child(2){top:22px}
+.flock .flight:nth-child(3){top:17px}
+#invitation,#details{padding-top:max(122px,calc(env(safe-area-inset-top) + 108px))}
+#invitation .flock,#details .flock{z-index:4}
+.final-screen{padding-top:max(134px,calc(env(safe-area-inset-top) + 119px))}
+.detail-lake{width:min(96vw,535px);height:clamp(132px,18.7vh,175px);overflow:clip}
+.fountain-scene{left:75%;height:97%;bottom:2%;z-index:1;filter:drop-shadow(0 9px 16px #13000690)}
+.detail-lake .ripples{left:2%;right:auto;width:46%;height:32%;bottom:1%}
+.detail-lake .swan-track{left:0;bottom:12%;width:min(125px,29vw,calc(13vh * .94));z-index:3}
+.active .detail-lake .swan-track{animation:separate-lake-swim 13s .6s linear infinite}
+@keyframes separate-lake-swim{
+  0%{left:-22%;opacity:0;transform:translate3d(0,-3px,-125px) rotateY(-13deg) scale(.74)}
+  12%{left:1%;opacity:1;transform:translate3d(0,-3px,-75px) rotateY(-7deg) scale(.83)}
+  36%{left:8%;opacity:1;transform:translate3d(0,1px,5px) rotateY(0deg) scale(.95)}
+  66%{left:21%;opacity:1;transform:translate3d(0,1px,23px) rotateY(4deg) scale(1.025)}
+  84%{left:26%;opacity:.7;transform:translate3d(0,-2px,3px) rotateY(9deg) scale(.97)}
+  100%{left:32%;opacity:0;transform:translate3d(0,-7px,-95px) rotateY(12deg) scale(.86)}
+}
+@media(max-width:600px){
+  .flock{height:135px}
+  .flight{width:calc(var(--size) * .79)}
+  .flock .flight:nth-child(1){top:10px}
+  .flock .flight:nth-child(2){top:24px}
+  .flock .flight:nth-child(3){top:16px}
+  #invitation,#details{padding-top:max(113px,calc(env(safe-area-inset-top) + 95px))}
+  .final-screen{padding-top:max(118px,calc(env(safe-area-inset-top) + 103px))}
+  .detail-lake{height:clamp(127px,18.4vh,165px)}
+  .fountain-scene{height:94%;bottom:3%;left:75%}
+}
+@media(max-height:640px){
+  .flock{height:110px}
+  .flight{width:calc(var(--size) * .61)}
+  #invitation,#details{padding-top:88px}
+  .final-screen{padding-top:87px}
+  .detail-lake{height:95px}
+  .fountain-scene{height:92%;bottom:2%}
+  .detail-lake .swan-track{width:68px}
+}
+@media(prefers-reduced-motion:reduce){.active .detail-lake .swan-track{animation:none!important;left:12%;opacity:1;transform:none}}
+
+
+/* After the cinematic envelope, the invitation becomes a vertically scrolling story. */
+.journey{position:absolute;inset:0;overflow-y:auto;overflow-x:hidden;height:100%;overscroll-behavior-y:contain;scroll-snap-type:y mandatory;scrollbar-width:none;visibility:hidden;opacity:0;pointer-events:none;-webkit-overflow-scrolling:touch;transition:opacity 1.15s ease,visibility 0s 1.15s}
+.journey::-webkit-scrollbar{display:none}
+.journey.opened{visibility:visible;opacity:1;pointer-events:auto;transition-delay:0s}
+.journey.programmatic{scroll-snap-type:none;scroll-behavior:auto}
+.journey .screen{position:relative;inset:auto;min-height:100%;height:100%;width:100%;visibility:visible;opacity:1;pointer-events:auto;transform:none;scroll-snap-align:start;scroll-snap-stop:always;transition:none;isolation:isolate}
+.journey .screen.active{transform:none}
+.journey .screen:not(.active) .card-wrap,.journey .screen:not(.active) .detail-card,.journey .screen:not(.active) .finish-content,.journey .screen:not(.active) .fountain-scene,.journey .screen:not(.active) .countdown-unit{opacity:1;animation:none}
+.journey .screen:not(.active) .fountain-scene{transform:translateX(-50%)}
+.journey .screen:not(.active) .swan-track{opacity:1}
+.journey .screen:not(.active) .detail-lake .swan-track{left:7%;transform:none}
+.journey .screen:not(.active) .flight{animation:none}
+.journey .screen .nav-btn{animation:none;opacity:1}
+.auto-scroll{position:absolute;top:max(12px,env(safe-area-inset-top));right:12px;z-index:31;border:1px solid #ffffff80;background:#350411c9;color:#fff;border-radius:100px;min-height:41px;padding:5px 11px;font-size:.74rem;display:flex;align-items:center;gap:6px;backdrop-filter:blur(7px)}
+.auto-scroll[hidden]{display:none}.auto-scroll:disabled{opacity:.57;cursor:default}
+.auto-scroll[aria-pressed=true]{background:#fff0d9;color:#580b23;border-color:#fff0d9}
+.auto-scroll-icon{font-size:1.1rem;line-height:1}
+.scroll-instruction{font-size:.73rem;line-height:1.45;text-align:center;margin:0;color:#80576a;z-index:6}
+.scroll-instruction::before{content:' ';display:inline-block;width:6px;height:6px;border-right:1px solid currentColor;border-bottom:1px solid currentColor;transform:rotate(45deg);margin-inline-end:8px;vertical-align:4px;animation:scroll-hint 1.75s ease-in-out infinite}
+@keyframes scroll-hint{0%,100%{transform:translateY(-2px) rotate(45deg);opacity:.5}50%{transform:translateY(3px) rotate(45deg);opacity:1}}
+/* A final card made from the existing embossed white paper and the couple's exact uploaded mark. */
+.closing-screen{gap:clamp(10px,2.1vh,20px);padding:clamp(92px,14vh,140px) 15px max(20px,env(safe-area-inset-bottom));color:#650b28}
+.closing-content{width:min(88vw,480px);gap:clamp(13px,2.5vh,24px);z-index:5;text-align:center;display:flex;flex-direction:column;align-items:center}
+.closing-heading{margin:0;color:#650b28;font-family:Thmanyah,Kufi,Tahoma,sans-serif;font-size:clamp(1.55rem,6.3vw,2.75rem);font-weight:500;line-height:1.65;letter-spacing:-.03em}
+.closing-monogram{width:min(100%,400px);height:clamp(170px,34vh,315px);isolation:isolate;overflow:hidden;position:relative;border:1px solid #a77a55;border-radius:clamp(18px,5vw,27px);background:radial-gradient(ellipse at 50% 36%,#7a2946aa,transparent 68%),url('assets/burgundy-background.webp') center/cover no-repeat;box-shadow:0 13px 32px #5b0b2529,inset 0 0 25px #29030e9c;display:grid;place-items:center}
+.closing-monogram::before{content:'';position:absolute;inset:8px;border:1px solid #d6b37a72;border-radius:calc(clamp(18px,5vw,27px) - 6px);pointer-events:none}
+.closing-monogram img{position:absolute;inset:0;width:100%;height:100%;max-height:100%;object-fit:contain;display:block;mix-blend-mode:screen;filter:grayscale(1) contrast(1.7) invert(1) sepia(.34);padding:13px;user-select:none;-webkit-user-drag:none}
+.closing-monogram::after{content:'';position:absolute;inset:-30%;background:linear-gradient(115deg,transparent 42%,#fff4d41e 48%,#fff0d45c 50%,#fff4d41e 52%,transparent 58%);opacity:0;pointer-events:none;transform:translateX(-70%);mix-blend-mode:screen}
+.active .closing-monogram::after{animation:closing-shine 5.5s 1.25s ease-in-out infinite}
+@keyframes closing-shine{0%,100%{opacity:0;transform:translateX(-70%)}15%{opacity:.65}36%{opacity:0;transform:translateX(70%)}}
+.closing-names{margin:0;font-size:clamp(1.58rem,6vw,2.5rem);font-weight:500;letter-spacing:-.03em;line-height:1.6;color:#650b28}
+.closing-divider{height:1px;width:60%;background:linear-gradient(90deg,transparent,#be9a6d,transparent);margin:0}
+.designer-credit{display:flex;flex-direction:column;align-items:center;gap:1px;font-size:clamp(.65rem,2.65vw,.72rem);color:#765044;line-height:1.55}
+.designer-credit p{margin:0}
+.tiktok-link{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:38px;padding-inline:8px;color:#650b28;text-decoration:none;font-size:clamp(.67rem,2.8vw,.74rem);font-weight:400;direction:ltr}.tiktok-link span{text-decoration:underline;text-decoration-color:#b3926b;text-underline-offset:3px}.tiktok-link .design-icon{width:14px;height:14px;flex:none;stroke:currentColor;stroke-width:1.35;fill:none;stroke-linecap:round;stroke-linejoin:round}
+
+.closing-screen .finish-nav .nav-btn{font-size:.82rem;min-width:125px;padding-inline:14px;min-height:41px}
+.closing-screen .finish-nav .secondary{background:#fff8efc7;border-color:#650b2855;color:#650b28}
+.active .closing-content{animation:finish-reveal 1.65s var(--cinema) both}
+@media(max-height:650px){.closing-screen{padding-top:80px;padding-bottom:10px;gap:8px}.closing-content{gap:9px}.closing-heading{font-size:1.35rem}.closing-monogram{height:clamp(120px,30vh,220px)}.closing-names{font-size:1.4rem}.designer-credit{gap:0}.closing-screen .finish-nav .nav-btn{min-height:37px;padding-block:5px}}
+@media(prefers-reduced-motion:reduce){.journey{transition:none}.active .closing-content{animation:none}.closing-monogram::after,.scroll-instruction::before{animation:none!important}}
+
+/* A single continuous invitation: a shared burgundy canvas, feathered paper transitions,
+   and one flock flying above the entire rolling scene. */
+.journey{scroll-snap-type:none!important;scroll-behavior:auto;background-color:#31040e;background-image:linear-gradient(180deg,#25020b30,#31071355),url('assets/burgundy-background.webp');background-position:center top;background-size:cover,cover;background-attachment:scroll,scroll;background-repeat:no-repeat;touch-action:pan-y;overflow-anchor:none}
+.journey .screen{scroll-snap-align:none;scroll-snap-stop:normal;min-height:0;opacity:1;visibility:visible;position:relative;isolation:isolate}
+.journey .screen.white,.journey .screen.dark{background:transparent}
+.journey .screen.white::before{content:'';position:absolute;inset:0;z-index:0;pointer-events:none;background:#fdfcfa url('assets/white-background.webp') center/cover no-repeat}
+.journey #invitation::before{mask-image:linear-gradient(to bottom,#000 0%,#000 calc(100% - 115px),transparent 100%)}
+.journey #closingPage::before{mask-image:linear-gradient(to bottom,transparent 0,#000 105px,#000 100%)}
+.journey .screen .flock{display:none!important}
+.journey-flock{z-index:9;position:absolute;inset:0 0 auto;pointer-events:none;opacity:.88;overflow:visible}
+.journey-flock[hidden]{display:none}
+.journey #invitation{height:100%;min-height:100%;padding-top:max(100px,calc(env(safe-area-inset-top) + 82px));padding-bottom:clamp(75px,10vh,100px);gap:7px;justify-content:center}
+.journey #details{height:100%;min-height:100%;padding-top:clamp(36px,6.8vh,68px);padding-bottom:clamp(14px,4vh,32px);gap:8px}
+.journey #locationPage{height:auto;min-height:min(78vh,700px);padding:clamp(44px,6.5vh,75px) 14px clamp(64px,9vh,95px)}
+.journey #closingPage{height:auto;min-height:100%;padding-top:clamp(135px,21vh,182px);padding-bottom:max(25px,env(safe-area-inset-bottom));gap:12px}
+.journey #closingPage .closing-content{margin:auto 0}
+.journey #invitation .scroll-instruction{margin-top:7px;color:#765044;z-index:6;font-size:.78rem}
+.journey #invitation .lake-white{z-index:6}
+.journey #details .card-area{z-index:5}
+.journey .screen:not(#invitation) .card-wrap,.journey .detail-card,.journey .finish-content,.journey .closing-content{animation:none!important;opacity:1!important;transform:none!important;filter:none}
+.journey .detail-card{filter:drop-shadow(0 17px 28px #12000677)}
+.journey .active .countdown-unit{animation:none!important;opacity:1;transform:none}
+.journey .final-clock .countdown-grid{margin-top:12px}
+.journey .final-location .location-map{margin-block:10px 5px}
+.journey .final-content{gap:clamp(17px,3.3vh,29px)}
+.journey .final-divider{margin:0}
+.journey #locationPage::after{content:'';position:absolute;top:0;left:30%;right:30%;height:1px;background:linear-gradient(90deg,transparent,#d9b07766,transparent);z-index:2;pointer-events:none}
+.journey #closingPage .designer-credit{margin-top:4px}
+.journey #closingPage .finish-nav{margin:0}
+.auto-scroll{min-width:111px;justify-content:center}
+.auto-scroll-icon{font-size:.95rem;line-height:1}
+.auto-scroll[aria-pressed=true] .auto-scroll-icon{font-size:.75rem}
+@media(max-height:640px){.journey #invitation{padding-top:80px;padding-bottom:68px}.journey #details{padding-top:30px;padding-bottom:12px}.journey #locationPage{min-height:96vh;gap:10px;padding:32px 12px 47px}.journey #closingPage{padding-top:115px;padding-bottom:18px;min-height:100%}.journey #closingPage .closing-content{gap:9px}.journey #invitation::before{mask-image:linear-gradient(#000 calc(100% - 76px),transparent)}.journey #closingPage::before{mask-image:linear-gradient(transparent,#000 80px,#000)}}
+@media(prefers-reduced-motion:reduce){.journey-flock{display:none!important}.journey{scroll-behavior:auto!important}}
+
+/* True Arabic font shaping, not a stretched raster or generated lettering:
+   self-hosted calligraphic Nastaliq for the three requested phrases; clear Kufi for the host. */
+@font-face{font-family:WeddingCalligraphy;src:url('assets/wedding-calligraphy.ttf') format('truetype');font-weight:700;font-display:swap}
+@font-face{font-family:HostBold;src:url('assets/host-bold.ttf') format('truetype');font-weight:700;font-display:swap}
+.teaser-card .teaser-text{font-family:WeddingCalligraphy,serif;font-size:clamp(1.75rem,6.9vw,3.65rem);font-weight:700;line-height:2.15;letter-spacing:normal;color:#650b28;text-shadow:0 1px 1px #fff6e4;white-space:nowrap;padding:.25em .16em;transform:none}
+.closing-heading,.closing-names{font-family:WeddingCalligraphy,serif;font-weight:700;letter-spacing:normal;line-height:2.08;text-rendering:optimizeLegibility;white-space:nowrap;color:#650b28}
+.closing-heading{font-size:clamp(2rem,8.8vw,3.65rem);margin:-4px 0 0}
+.closing-names{font-size:clamp(2.1rem,9.2vw,3.7rem);margin:-5px 0 -4px}
+.closing-heading,.closing-names,.teaser-text{background:linear-gradient(155deg,#3d071a,#841438 48%,#43091c 78%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.card-wrap{container-type:inline-size}
+.invitation-host{position:absolute;z-index:5;left:24%;right:24%;top:32.75%;height:4.27%;display:flex;align-items:center;justify-content:center;white-space:nowrap;text-align:center;direction:rtl;gap:.23em;font-family:Kufi,Tahoma,sans-serif;font-weight:400;font-size:4.04cqw;line-height:1.38;color:#1b1516;background:linear-gradient(90deg,#f3efec 0%,#f2eeeb 100%);box-shadow:0 0 2px 1px #f2eeebaa;border-radius:1px}
+.invitation-host strong{font-family:HostBold,Kufi,Tahoma,sans-serif;font-size:1.085em;font-weight:700;color:#210d12}
+@media(max-height:650px){.closing-heading{font-size:clamp(1.7rem,7.5vw,2.9rem)}.closing-names{font-size:clamp(1.8rem,8vw,3rem)}.closing-content{gap:7px}.closing-heading,.closing-names{line-height:1.85}.journey #closingPage .closing-content{gap:8px}}
+
+/* Preserve all Nastaliq ascenders and descenders: solid ink (no text-clipping mask)
+   plus deliberately generous line boxes and responsive space on the final card. */
+.teaser-card .teaser-text{
+  color:#650b28!important;-webkit-text-fill-color:#650b28!important;
+  background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;
+  text-shadow:none!important;font-size:clamp(1.75rem,7.1vw,3.65rem);
+  line-height:2.2;padding:.32em .2em;overflow:visible;
+}
+.journey #closingPage{padding-top:clamp(102px,14vh,138px);padding-bottom:max(24px,env(safe-area-inset-bottom));overflow:visible}
+.journey #closingPage .closing-content{gap:clamp(8px,1.65vh,15px);overflow:visible}
+.closing-heading,.closing-names{
+  width:100%;flex:none;display:block;overflow:visible;max-width:100%;
+  background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;
+  color:#650b28!important;-webkit-text-fill-color:#650b28!important;
+  line-height:2.2;margin:0;padding:.18em 9px .23em;
+  text-align:center;letter-spacing:normal;text-shadow:none;
+}
+.closing-heading{font-size:clamp(1.65rem,8.5vw,3.4rem)}
+.closing-names{font-size:clamp(1.7rem,8.7vw,3.45rem)}
+.closing-monogram{height:clamp(150px,31vh,300px);flex:none}
+@media(max-height:650px){
+  .journey #closingPage{padding-top:84px;padding-bottom:max(16px,env(safe-area-inset-bottom))}
+  .journey #closingPage .closing-content{gap:6px}
+  .closing-heading{font-size:clamp(1.5rem,7.6vw,2.85rem)}
+  .closing-names{font-size:clamp(1.55rem,7.8vw,2.9rem)}
+  .closing-heading,.closing-names{line-height:2.05;padding:.12em 7px .15em}
+  .closing-monogram{height:clamp(110px,27vh,190px)}
+}
+
+/* The closed original stays absolutely intact; opening uses two overlapping
+   photographic surfaces that follow the lace and the complete wax seal. */
+.envelope-stage{transform-style:flat;perspective:1100px;perspective-origin:50% 11%;isolation:isolate;transform-origin:50% 20%}
+.envelope-back{z-index:1;transform:none;box-shadow:inset 0 9px 20px #3c202022,0 10px 24px #10000444}
+.envelope-back::before{display:none}
+.flap{z-index:2;transform-origin:50% 10.95%;clip-path:polygon(0 0,100% 0,100% 34%,87% 43%,74% 54%,64% 62%,61.5% 70.5%,55% 75.7%,50% 77%,45% 75.7%,38.5% 70.5%,36% 62%,26% 54%,13% 43%,0 34%)}
+.front{z-index:5;clip-path:polygon(0 32%,13% 42%,26% 53%,36% 61%,38.5% 69.5%,45% 74.7%,50% 76%,55% 74.7%,61.5% 69.5%,64% 61%,74% 53%,87% 42%,100% 32%,100% 100%,0 100%)}
+.whole{z-index:6}
+.paper-feed{z-index:4;transform:none;clip-path:inset(-180% 4.4% 9.5% 4.4%)}
+.paper-feed .extract{top:11%;width:62%;transform:translateX(-50%) translateY(86%) scale(.94)}
+.teaser-card{border-color:#8d67542b;box-shadow:0 7px 18px #39112425}
+.teaser-card::before{display:none}
+.opening .whole{opacity:0;transition:opacity .45s ease .12s}
+.opening .front{opacity:1;transform:none;animation:none}
+.opening .flap{animation:clean-hinge 3.5s .22s cubic-bezier(.45,.03,.18,1) both}
+.opening .paper-feed .extract{animation:slow-paper-feed 6.85s 2.15s cubic-bezier(.34,.02,.31,1) both}
+.opening .envelope-stage{animation:slow-camera 11.4s cubic-bezier(.39,.03,.24,1) both}
+.opening .seal-light{animation:seal-bloom 3.2s .2s ease both;opacity:0}
+.seal-light::before,.seal-light::after{display:none}
+.cinema-light{background:radial-gradient(ellipse at 50% 50%,#fffdf5e8 0%,#fff5e0c9 20%,#f2d1a96b 52%,transparent 85%)}
+.cinema-light.play{animation-duration:2.4s}
+@keyframes clean-hinge{0%{transform:rotateX(0deg);opacity:1}48%{transform:rotateX(-84deg);opacity:1}100%{transform:rotateX(-151deg);opacity:1}}
+@keyframes slow-paper-feed{0%{opacity:0;transform:translateX(-50%) translateY(86%) scale(.94)}10%{opacity:1;transform:translateX(-50%) translateY(72%) scale(.94)}51%{opacity:1;transform:translateX(-50%) translateY(-25%) scale(.94)}72%,100%{opacity:1;transform:translateX(-50%) translateY(-52%) scale(.94)}}
+@keyframes slow-camera{0%,67%{transform:translate3d(0,0,0) scale(1)}79%{transform:translate3d(0,5%,35px) scale(1.06)}90%{transform:translate3d(0,15%,190px) scale(1.29)}100%{transform:translate3d(0,26%,480px) scale(1.9)}}
+/* Keep the sky underneath the fixed sound/scroll controls. Birds enter and
+   leave with eased opacity, and fly slowly without crowding the wording. */
+.cover .flock,.journey-flock{top:max(49px,calc(env(safe-area-inset-top) + 43px));height:105px;overflow:visible;z-index:7}
+.cover .flock .flight:nth-child(1),.journey-flock .flight:nth-child(1){top:5px;width:clamp(37px,13vw,74px);animation-duration:19s;animation-delay:-2.5s}
+.cover .flock .flight:nth-child(2),.journey-flock .flight:nth-child(2){top:14px;width:clamp(30px,10vw,57px);animation-duration:23s;animation-delay:-13s}
+.cover .flock .flight:nth-child(3),.journey-flock .flight:nth-child(3){top:3px;width:clamp(25px,8vw,44px);animation-duration:27s;animation-delay:-20s}
+.dove{animation-duration:.92s}
+.journey .active .detail-lake .swan-track{animation-duration:19s}
+.journey .active .lake-white .swan-track{animation-duration:4.7s,11s;animation-delay:.5s,5.2s}
+.journey .active .lake-white .swan-track.right{animation-delay:.75s,5.45s}
+.journey .active .swan-hull{animation-duration:6s}
+.journey #details{padding-top:clamp(45px,7.4vh,72px)}
+.journey #locationPage{min-height:min(100vh,844px);padding-top:clamp(64px,9.2vh,92px);padding-bottom:clamp(38px,6vh,60px)}
+.journey #locationPage::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,#28020bb8 0%,#28020b67 44%,transparent 80%);pointer-events:none;z-index:1}
+@media(max-height:650px){.journey #details{padding-top:34px}.journey #locationPage{min-height:100%;padding-top:68px;padding-bottom:20px}.journey .final-content{gap:10px}.cover .flock,.journey-flock{top:max(49px,calc(env(safe-area-inset-top) + 43px));height:84px}}
+@media(prefers-reduced-motion:reduce){.cover .flock,.journey-flock,.paper-feed{display:none!important}.opening .envelope-stage{animation:none!important}}
+
+
+/* Family dedication sits directly above the original envelope. */
+.cover-family{position:relative;z-index:7;width:100%;text-align:center;margin:0 0 clamp(2px,.8vh,8px);padding:0 4px;display:flex;flex-direction:column;align-items:center;gap:4px;color:#fff8ed;font-family:Kufi,Tahoma,sans-serif;line-height:1.85;font-weight:400;text-shadow:0 2px 18px #160006a5;transition:opacity 1s ease,transform 1s var(--cinema);pointer-events:none}
+.cover-family span{font-size:clamp(.95rem,3.7vw,1.24rem);color:#efd3a8;font-weight:400}
+.cover-family strong{font-family:HostBold,Kufi,Tahoma,sans-serif;font-size:clamp(1.04rem,4.6vw,1.95rem);line-height:1.8;font-weight:700;white-space:nowrap;color:#fff8eb}
+.opening .cover-family{opacity:0;transform:translateY(-13px)}
+@media(max-height:640px){.cover-family{gap:2px;margin-bottom:0;line-height:1.6}.cover-family strong{line-height:1.65}}
+@media(max-height:440px) and (min-width:640px){.cover-family strong{font-size:1.15rem}.cover-family span{font-size:.85rem}.envelope-group{width:min(65vw,410px)}}
+
+</style>
+</head>
+<body>
+<main class="app" id="app">
+  <audio id="weddingMusic" src="assets/wedding-music.mp3" preload="auto" loop playsinline></audio>
+  <button class="sound" id="sound" aria-pressed="true" aria-label="إيقاف الموسيقى والمؤثرات الصوتية">الصوت: تشغيل</button>
+  <section class="screen dark cover active" id="cover" aria-label="الظرف الأصلي">
+    <div class="cover-haze" aria-hidden="true"></div>
+    <div class="flock" aria-hidden="true">
+      <div class="flight" style="--top:-10px;--size:112px;--trip:10.5s;--wait:-2.8s"><div class="dove"></div></div>
+      <div class="flight reverse" style="--top:10px;--size:89px;--trip:12.5s;--wait:-6.7s;--wing-delay:-.24s"><div class="dove"></div></div>
+      <div class="flight" style="--top:1px;--size:69px;--trip:14s;--wait:-10.8s;--wing-delay:-.42s"><div class="dove"></div></div>
+    </div>
+    <div class="envelope-group" id="envelopeGroup">
+      <h1 class="cover-family"><span>أفراح عائلة</span><strong>المرحوم الشيخ أحمد خليل</strong></h1>
+      <div class="envelope-stage" id="envelopeStage" aria-hidden="true">
+        <div class="envelope-back"></div>
+        <div class="paper-feed"><div class="extract teaser-card"><p class="teaser-text">دعوة خاصة</p></div></div>
+        <img class="piece front" src="assets/envelope.webp" alt="">
+        <img class="piece flap" src="assets/envelope.webp" alt="">
+        <img class="piece whole" src="assets/envelope.webp" alt="">
+        <div class="seal-light"></div>
+      </div>
+      <button class="open-btn" id="open">افتح الظرف</button>
+    </div>
+  </section>
+  <button class="auto-scroll" id="autoScroll" aria-pressed="false" hidden><span class="auto-scroll-icon" id="autoIcon" aria-hidden="true">Ⅱ</span><span id="autoLabel">تمرير تلقائي</span></button>
+  <div class="journey" id="journey" aria-label="دعوة زفاف متصلة، يمكنك التمرير يدويًا في أي وقت" tabindex="0" inert>
+  <section class="screen white" id="invitation" aria-label="دعوة زفاف سمية">
+    <div class="flock" aria-hidden="true">
+      <div class="flight" style="--top:-10px;--size:112px;--trip:10.5s;--wait:-2.8s"><div class="dove"></div></div>
+      <div class="flight reverse" style="--top:10px;--size:89px;--trip:12.5s;--wait:-6.7s;--wing-delay:-.24s"><div class="dove"></div></div>
+      <div class="flight" style="--top:1px;--size:69px;--trip:14s;--wait:-10.8s;--wing-delay:-.42s"><div class="dove"></div></div>
+    </div>
+    <div class="card-area">
+      <div class="card-wrap">
+        <img class="original-card" src="assets/invitation.webp" alt="بطاقة دعوة زفاف سمية، تتشرف أم طاهر بدعوتكم لحضور حفل زفاف ابنتها" width="1458" height="2048">
+        <div class="text-reveal" aria-hidden="true" style="--l:27%;--r:27%;--t:13.8%;--b:80.1%;--delay:.53s;--out-delay:.22s;--paper:#f4f0eb"><div class="paper-mask"></div><img class="ink" src="assets/invitation.webp" alt=""></div>
+        <div class="text-reveal" aria-hidden="true" style="--l:24%;--r:24%;--t:22%;--b:70.1%;--delay:.85s;--out-delay:.15s;--paper:#f3efeb"><div class="paper-mask"></div><img class="ink" src="assets/invitation.webp" alt=""></div>
+        <div class="text-reveal" aria-hidden="true" style="--l:24%;--r:24%;--t:37.25%;--b:59.2%;--delay:1.16s;--out-delay:.08s;--paper:#f2eeeb"><div class="paper-mask"></div><img class="ink" src="assets/invitation.webp" alt=""></div>
+        <div class="text-reveal" aria-hidden="true" style="--l:23%;--r:18%;--t:46.5%;--b:33.9%;--delay:1.53s;--out-delay:0s;--paper:#f2eeeb"><div class="paper-mask"></div><img class="ink" src="assets/invitation.webp" alt=""></div>
+        <div class="invitation-host" aria-label="تتشرف أم طاهر بدعوتكم"><span>تتشرف</span><strong>أم طاهر</strong><span>بدعوتكم</span></div>
+        <div class="card-sheen" aria-hidden="true"></div>
+      </div>
+    </div>
+    <div class="lake lake-white" aria-hidden="true">
+      <div class="ripples"></div>
+      <div class="swan-track left"><div class="swan-hull">
+        <div class="bird left"><img data-swan src="assets/swans.webp" alt=""></div>
+        <div class="bird left reflection"><img data-swan src="assets/swans.webp" alt=""></div>
+      </div></div>
+      <div class="swan-track right"><div class="swan-hull">
+        <div class="bird right"><img data-swan src="assets/swans.webp" alt=""></div>
+        <div class="bird right reflection"><img data-swan src="assets/swans.webp" alt=""></div>
+      </div></div>
+    </div>
+  </section>
+  <section class="screen dark details-screen" id="details" aria-label="تفاصيل الحفل الأصلية">
+    <div class="ambient" aria-hidden="true"></div>
+    <div class="flock" aria-hidden="true">
+      <div class="flight" style="--top:-10px;--size:112px;--trip:10.5s;--wait:-2.8s"><div class="dove"></div></div>
+      <div class="flight reverse" style="--top:10px;--size:89px;--trip:12.5s;--wait:-6.7s;--wing-delay:-.24s"><div class="dove"></div></div>
+      <div class="flight" style="--top:1px;--size:69px;--trip:14s;--wait:-10.8s;--wing-delay:-.42s"><div class="dove"></div></div>
+    </div>
+    <div class="card-area"><img class="detail-card" src="assets/details.webp" alt="بطاقة تفاصيل حفل الزفاف الأصلية، الثلاثاء 12 يناير 2027، قاعة أفراح الذهبية، الاستقبال الساعة 11:00 مساءً، الزفة الساعة 12:00، ممنوع اصطحاب الجوالات في صالة النساء" width="1442" height="2048"></div>
+    <div class="lake detail-lake" aria-hidden="true">
+      <div class="fountain-scene" aria-hidden="true"><img src="assets/fountain.webp" alt=""><i class="water-stream" style="--x:33%;--y:14%;--h:13%;--d:-0.00s"></i><i class="water-stream" style="--x:66%;--y:14%;--h:13%;--d:-0.11s"></i><i class="water-stream" style="--x:24%;--y:28%;--h:19%;--d:-0.22s"></i><i class="water-stream" style="--x:76%;--y:28%;--h:19%;--d:-0.33s"></i><i class="water-stream" style="--x:13%;--y:48%;--h:31%;--d:-0.44s"></i><i class="water-stream" style="--x:26%;--y:49%;--h:28%;--d:-0.55s"></i><i class="water-stream" style="--x:74%;--y:49%;--h:28%;--d:-0.66s"></i><i class="water-stream" style="--x:86%;--y:48%;--h:31%;--d:-0.77s"></i></div>
+      <div class="ripples"></div>
+      <div class="swan-track left"><div class="swan-hull">
+        <div class="bird left"><img data-swan src="assets/swans.webp" alt=""></div>
+        <div class="bird left reflection"><img data-swan src="assets/swans.webp" alt=""></div>
+      </div></div>
+    </div>
+  </section>
+  <section class="screen dark finish-screen countdown-screen final-screen" id="locationPage" aria-label="موقع الحفل والوقت المتبقي">
+    <div class="ambient" aria-hidden="true"></div>
+    <div class="flock" aria-hidden="true">
+      <div class="flight" style="--top:-10px;--size:112px;--trip:10.5s;--wait:-2.8s"><div class="dove"></div></div>
+      <div class="flight reverse" style="--top:10px;--size:89px;--trip:12.5s;--wait:-6.7s;--wing-delay:-.24s"><div class="dove"></div></div>
+      <div class="flight" style="--top:1px;--size:69px;--trip:14s;--wait:-10.8s;--wing-delay:-.42s"><div class="dove"></div></div>
+    </div>
+    <div class="finish-content final-content">
+      <div class="final-location">
+        <div class="location-pin" aria-hidden="true"></div>
+        <h2>موقع الحفل</h2>
+        <p class="location-name">قاعة أفراح الذهبية</p>
+        <p class="location-address">جدة · حي العدل · طريق الحرمين السريع</p>
+        <a class="location-map" href="https://www.google.com/maps/search/?api=1&amp;query=%D9%82%D8%A7%D8%B9%D8%A9%20%D8%A3%D9%81%D8%B1%D8%A7%D8%AD%20%D8%A7%D9%84%D8%B0%D9%87%D8%A8%D9%8A%D8%A9%20%D8%AC%D8%AF%D8%A9&amp;query_place_id=ChIJ61hXGlzNwxURY_GdI2EFgeg" target="_blank" rel="noopener noreferrer">فتح الموقع في خرائط Google</a>
+      </div>
+      <div class="final-divider" aria-hidden="true"></div>
+      <div class="final-clock">
+        <h2 id="countdownHeading">الوقت المتبقي</h2>
+        <p class="countdown-date">الثلاثاء، 12 يناير 2027 · الساعة 11 مساءً</p>
+        <div class="countdown-grid" role="group" aria-label="الوقت المتبقي حتى الاستقبال"><div class="countdown-unit" style="--i:0"><span class="countdown-number" id="days">00</span><span class="countdown-label">يوم</span></div><div class="countdown-unit" style="--i:1"><span class="countdown-number" id="hours">00</span><span class="countdown-label">ساعة</span></div><div class="countdown-unit" style="--i:2"><span class="countdown-number" id="minutes">00</span><span class="countdown-label">دقيقة</span></div><div class="countdown-unit" style="--i:3"><span class="countdown-number" id="seconds">00</span><span class="countdown-label">ثانية</span></div></div>
+      </div>
+    </div>
+  </section>
+  <section class="screen white closing-screen" id="closingPage" aria-label="ختام دعوة زفاف رمضان وسمية">
+    <div class="flock" aria-hidden="true">
+      <div class="flight" style="--top:-10px;--size:112px;--trip:10.5s;--wait:-2.8s"><div class="dove"></div></div>
+      <div class="flight reverse" style="--top:10px;--size:89px;--trip:12.5s;--wait:-6.7s;--wing-delay:-.24s"><div class="dove"></div></div>
+      <div class="flight" style="--top:1px;--size:69px;--trip:14s;--wait:-10.8s;--wing-delay:-.42s"><div class="dove"></div></div>
+    </div>
+    <div class="closing-content">
+      <h2 class="closing-heading">ننتظركم بكل حب</h2>
+      <div class="closing-monogram"><img src="assets/couple-monogram.jpeg" alt="حروف رمضان وسمية المرفقة" width="3098" height="3872"></div>
+      <p class="closing-names">سمية ورمضان</p>
+      <div class="closing-divider" aria-hidden="true"></div>
+      <div class="finish-nav"><button class="nav-btn secondary" id="restart">إعادة فتح الدعوة</button></div>
+      <div class="designer-credit"><p>تصميم: المصممة زيونة</p><a class="tiktok-link" href="https://www.tiktok.com/@zsh_114?_r=1&amp;_t=ZS-9CNL2KxtIoh" rel="noopener noreferrer" target="_blank" aria-label="حساب المصممة زيونة على تيك توك"><svg class="design-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3l9 9-5 1.5-3.5 7.5-9.5-9.5 7.5-3.5L12 3Z"/><path d="m3.5 11.5 6 6m-1-5.5 4.5-4.5"/><circle cx="13" cy="10" r="1.35"/></svg><span>@zsh_114</span></a></div>
+    </div>
+  </section>
+  </div>
+  <div class="flock journey-flock" id="journeyFlock" aria-hidden="true" hidden>
+    <div class="flight" style="--top:13px;--size:103px;--trip:10.5s;--wait:-2.8s"><div class="dove"></div></div>
+    <div class="flight reverse" style="--top:22px;--size:80px;--trip:12.5s;--wait:-6.7s;--wing-delay:-.24s"><div class="dove"></div></div>
+    <div class="flight" style="--top:16px;--size:63px;--trip:14s;--wait:-10.8s;--wing-delay:-.42s"><div class="dove"></div></div>
+  </div>
+  <div id="cinemaLight" class="cinema-light" aria-hidden="true"></div>
+</main>
+<script>
+const app=document.getElementById('app');
+const cover=document.getElementById('cover'),invitation=document.getElementById('invitation'),details=document.getElementById('details');
+const locationPage=document.getElementById('locationPage'),closingPage=document.getElementById('closingPage');
+const journey=document.getElementById('journey'),autoButton=document.getElementById('autoScroll'),autoLabel=document.getElementById('autoLabel'),autoIcon=document.getElementById('autoIcon'),journeyFlock=document.getElementById('journeyFlock');
+const pages=[invitation,details,locationPage,closingPage];
+const cinemaLight=document.getElementById('cinemaLight'),envelopeGroup=document.getElementById('envelopeGroup'),openButton=document.getElementById('open'),soundButton=document.getElementById('sound');
+const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const weddingMusic=document.getElementById('weddingMusic');
+weddingMusic.volume=.58;
+let current=cover,busy=false,soundEnabled=true,audioContext;
+const dur=ms=>reducedMotion?30:ms;
+// Same original swan pixels, with only the connected almost-white exterior made transparent at render time.
+// This avoids placing a white rectangular background on the burgundy scene, without modifying the uploaded photo.
+async function prepareSwans(){
+  try{
+    const original=new Image();original.src='assets/swans.webp';await original.decode();
+    const canvas=document.createElement('canvas');
+    canvas.width=original.naturalWidth;canvas.height=original.naturalHeight;
+    const w=canvas.width,h=canvas.height,ctx=canvas.getContext('2d',{willReadFrequently:true});
+    ctx.drawImage(original,0,0);const picture=ctx.getImageData(0,0,w,h),data=picture.data;
+    const n=w*h,visited=new Uint8Array(n),queue=new Int32Array(n);let head=0,tail=0;
+    const nearWhite=p=>{const q=p*4;return Math.max(Math.abs(data[q]-254),Math.abs(data[q+1]-254),Math.abs(data[q+2]-254));};
+    function push(p){if(p<0||p>=n||visited[p])return;visited[p]=1;if(nearWhite(p)<=9)queue[tail++]=p;}
+    for(let x=0;x<w;x++){push(x);push((h-1)*w+x);}
+    for(let y=0;y<h;y++){push(y*w);push(y*w+w-1);}
+    while(head<tail){const p=queue[head++],x=p%w,y=(p/w)|0;const d=nearWhite(p);data[p*4+3]=Math.round(Math.min(1,Math.max(0,(d-2)/7))*255);if(x>0)push(p-1);if(x<w-1)push(p+1);if(y>0)push(p-w);if(y<h-1)push(p+w);}
+    ctx.putImageData(picture,0,0);
+    const mask=canvas.toDataURL('image/png');
+    await Promise.all([...document.querySelectorAll('img[data-swan]')].map(async image=>{image.src=mask;try{await image.decode()}catch{}}));
+    app.classList.add('swans-ready');
+  }catch{app.classList.add('swans-fallback');}
+}
+prepareSwans();
+function audio(){if(!soundEnabled)return null;try{const Ctx=window.AudioContext||window.webkitAudioContext;if(!Ctx)return null;if(!audioContext)audioContext=new Ctx();if(audioContext.state==='suspended')audioContext.resume().catch(()=>{});return audioContext}catch{return null}}
+let envelopeFX=null, envelopeOpenedAt=0;
+function stopEnvelopeFoley(){
+  if(!envelopeFX)return;
+  const fx=envelopeFX;envelopeFX=null;
+  try{fx.gain.gain.setTargetAtTime(.0001,fx.ctx.currentTime,.025);fx.source.stop(fx.ctx.currentTime+.09)}catch{}
+}
+function envelopeFoley(offset=0){
+  const ctx=audio();if(!ctx||document.hidden||reducedMotion||offset>=9.4)return;
+  stopEnvelopeFoley();
+  const sr=ctx.sampleRate,seconds=9.4,buffer=ctx.createBuffer(1,Math.floor(sr*seconds),sr),samples=buffer.getChannelData(0);
+  let seed=94187;const random=()=>{seed=(seed*1664525+1013904223)>>>0;return seed/4294967296*2-1};
+  function rustle(start,duration,amp,hardness=.5){
+    const base=Math.floor(start*sr),len=Math.floor(duration*sr);let mid=0,low=0,grain=0;
+    for(let n=0;n<len&&base+n<samples.length;n++){
+      const t=n/sr,phase=t/duration;
+      const noise=random();mid+=(noise-mid)*(.11+.19*hardness);low+=(noise-low)*.026;
+      if(n%Math.max(1,Math.floor(sr*.009))===0)grain=.57+.43*(random()+1)/2;
+      const texture=(noise-mid)*(.21+.33*hardness)+(mid-low)*1.2;
+      const envelope=Math.pow(Math.sin(Math.PI*phase),.76)*(.66+.34*Math.sin(25*t+1.3)**2)*grain;
+      samples[base+n]+=amp*texture*envelope;
+    }
+  }
+  function snap(start,amp,frequency){
+    const base=Math.floor(start*sr),len=Math.floor(.145*sr);let warm=0;
+    for(let n=0;n<len&&base+n<samples.length;n++){
+      const t=n/sr,raw=random();warm+=(raw-warm)*.22;
+      const crack=(raw-warm)*Math.exp(-t*68)*.53;
+      const body=(Math.sin(2*Math.PI*frequency*t)*.43+warm*.35)*Math.exp(-t*28);
+      samples[base+n]+=amp*(crack+body)*Math.min(1,t*1200);
+    }
+  }
+  // First release the wax, then lift the flap with soft irregular paper creases.
+  snap(.15,.29,170);snap(.29,.16,205);rustle(.30,.50,.18,.78);
+  rustle(.72,.55,.20,.55);rustle(1.25,.69,.16,.60);rustle(1.96,.62,.17,.64);snap(2.37,.11,120);rustle(2.63,.68,.15,.55);
+  // Delicate sliding friction during the card's continuous upward motion.
+  rustle(2.97,.93,.18,.30);rustle(3.72,.89,.15,.35);rustle(4.45,.98,.15,.35);rustle(5.26,.86,.14,.32);rustle(6.03,.72,.12,.28);rustle(6.75,.63,.105,.30);rustle(7.35,.52,.085,.30);rustle(7.95,.41,.07,.27);
+  const source=ctx.createBufferSource();source.buffer=buffer;
+  const high=ctx.createBiquadFilter();high.type='highpass';high.frequency.value=105;
+  const lowPass=ctx.createBiquadFilter();lowPass.type='lowpass';lowPass.frequency.value=6300;
+  const gain=ctx.createGain();gain.gain.value=.88;
+  source.connect(high).connect(lowPass).connect(gain).connect(ctx.destination);
+  envelopeFX={ctx,source,gain};source.onended=()=>{if(envelopeFX?.source===source)envelopeFX=null;try{source.disconnect();high.disconnect();lowPass.disconnect();gain.disconnect()}catch{}};
+  source.start(ctx.currentTime,Math.max(0,offset));
+}
+function swish(seconds=.75,volume=.060){const ctx=audio();if(!ctx)return;const t=ctx.currentTime,length=Math.floor(ctx.sampleRate*seconds),buffer=ctx.createBuffer(1,length,ctx.sampleRate),samples=buffer.getChannelData(0);for(let i=0;i<length;i++)samples[i]=(Math.random()*2-1)*.5;const source=ctx.createBufferSource();source.buffer=buffer;const filter=ctx.createBiquadFilter();filter.type='bandpass';filter.frequency.setValueAtTime(1300,t);filter.frequency.exponentialRampToValueAtTime(390,t+seconds);filter.Q.value=.5;const gain=ctx.createGain();gain.gain.setValueAtTime(.0001,t);gain.gain.exponentialRampToValueAtTime(volume,t+seconds*.28);gain.gain.exponentialRampToValueAtTime(.0001,t+seconds);source.connect(filter).connect(gain).connect(ctx.destination);source.start(t);source.stop(t+seconds)}
+function glint(){const ctx=audio();if(!ctx)return;const t=ctx.currentTime,osc=ctx.createOscillator(),gain=ctx.createGain();osc.type='sine';osc.frequency.setValueAtTime(960,t);osc.frequency.exponentialRampToValueAtTime(730,t+.24);gain.gain.setValueAtTime(.0001,t);gain.gain.exponentialRampToValueAtTime(.020,t+.035);gain.gain.exponentialRampToValueAtTime(.0001,t+.36);osc.connect(gain).connect(ctx.destination);osc.start(t);osc.stop(t+.38)}
+// Quiet original water ambience is synthesized inside the browser and faded when the scene changes.
+let waterFX=null;
+function startWater(){
+  if(waterFX||!soundEnabled||current!==details||document.hidden)return;
+  const ctx=audio();if(!ctx)return;
+  try{
+    const seconds=6,length=Math.floor(ctx.sampleRate*seconds),buffer=ctx.createBuffer(1,length,ctx.sampleRate),data=buffer.getChannelData(0);
+    let previous=0;for(let i=0;i<length;i++){const white=Math.random()*2-1;previous=previous*.87+white*.13;const ripple=.89+.11*Math.sin(i/ctx.sampleRate*Math.PI*2*.5);data[i]=(white*.36+previous*.64)*ripple;}
+    // Blend the two ends of the loop for uninterrupted water flow.
+    const cross=Math.floor(ctx.sampleRate*.045);
+    for(let i=0;i<cross;i++){const t=i/cross;const a=data[i],b=data[length-cross+i];data[i]=b*(1-t)+a*t;data[length-cross+i]=b*(1-t)+a*t;}
+    const source=ctx.createBufferSource();source.buffer=buffer;source.loop=true;
+    const high=ctx.createBiquadFilter();high.type='highpass';high.frequency.value=510;high.Q.value=.35;
+    const low=ctx.createBiquadFilter();low.type='lowpass';low.frequency.value=3650;low.Q.value=.6;
+    const level=ctx.createGain();level.gain.setValueAtTime(.0001,ctx.currentTime);level.gain.linearRampToValueAtTime(.052,ctx.currentTime+1.1);
+    source.connect(high).connect(low).connect(level).connect(ctx.destination);
+    source.start();waterFX={source,level,ctx};
+  }catch{}
+}
+function stopWater(){
+  if(!waterFX)return;const fx=waterFX;waterFX=null;const t=fx.ctx.currentTime;
+  try{fx.level.gain.cancelScheduledValues(t);fx.level.gain.setValueAtTime(fx.level.gain.value,t);fx.level.gain.linearRampToValueAtTime(.0001,t+.35);fx.source.stop(t+.4);fx.source.onended=()=>{try{fx.source.disconnect();fx.level.disconnect()}catch{}}}catch{}
+}
+function syncWater(){if(current===details&&soundEnabled&&!document.hidden)startWater();else stopWater()}
+// Exact MP3 supplied by the invitation owner, stored locally for reliable playback.
+// It starts only from opening the envelope (a user gesture); the supplied file repeats when playback reaches its end.
+function syncMusic(){
+  if(!soundEnabled||document.hidden||(current===cover&&!busy)){weddingMusic.pause();return;}
+  if(weddingMusic.paused)weddingMusic.play().catch(()=>{soundButton.title='اضغط زر الصوت لإعادة تشغيل الموسيقى';});
+}
+function resetMusic(){weddingMusic.pause();try{weddingMusic.currentTime=0;}catch{}}
+document.addEventListener('visibilitychange',()=>{syncWater();syncMusic();if(document.hidden)stopEnvelopeFoley();else if(current===cover&&busy&&soundEnabled)envelopeFoley((performance.now()-envelopeOpenedAt)/1000)});
+soundButton.addEventListener('click',()=>{
+  soundEnabled=!soundEnabled;soundButton.setAttribute('aria-pressed',String(soundEnabled));soundButton.setAttribute('aria-label',soundEnabled?'إيقاف الموسيقى والمؤثرات الصوتية':'تشغيل الموسيقى والمؤثرات الصوتية');soundButton.textContent=soundEnabled?'الصوت: تشغيل':'الصوت: إيقاف';
+  if(soundEnabled){glint();if(current===cover&&busy)envelopeFoley((performance.now()-envelopeOpenedAt)/1000);}else stopEnvelopeFoley();syncWater();syncMusic();
+});
+// After the envelope, keep every section in one document flow: no snapping,
+// no page-step transitions, and no buttons needed to move through the invitation.
+let autoEnabled=false,autoTimer=0,autoFrame=0,sceneFrame=0,autoPosition=0,lastTick=0,autoStarted=0;
+let readingUntil=0;const readingPauses=new Set();
+function setScene(next){
+  if(current===next)return;
+  current=next;syncWater();
+}
+function updateVisibleScenes(){
+  sceneFrame=0;if(current===cover||!journey.classList.contains('opened'))return;
+  const top=journey.scrollTop,bottom=top+journey.clientHeight,middle=top+journey.clientHeight*.54;
+  for(const page of pages){
+    if(page.offsetTop<bottom-20&&page.offsetTop+page.offsetHeight>top+20)page.classList.add('active');
+  }
+  const page=pages.find(p=>middle>=p.offsetTop&&middle<p.offsetTop+p.offsetHeight)||closingPage;
+  setScene(page);
+}
+journey.addEventListener('scroll',()=>{if(!sceneFrame)sceneFrame=requestAnimationFrame(updateVisibleScenes);},{passive:true});
+function beginJourney(){
+  stopEnvelopeFoley();weddingMusic.volume=.58;
+  readingPauses.clear();readingUntil=0;journey.classList.add('opened');journey.inert=false;journey.scrollTop=0;
+  cover.classList.remove('active');cover.classList.add('leaving');cover.inert=true;
+  autoButton.hidden=false;journeyFlock.hidden=false;journeyFlock.classList.add('active');
+  setScene(invitation);invitation.classList.add('active');busy=false;
+  setTimeout(()=>cover.classList.remove('leaving'),dur(1360));
+  journey.focus({preventScroll:true});
+  setAuto(!reducedMotion,11500);
+}
+function light(){cinemaLight.classList.remove('play');void cinemaLight.offsetWidth;cinemaLight.classList.add('play')}
+function openEnvelope(){if(busy||current!==cover)return;busy=true;envelopeOpenedAt=performance.now();openButton.disabled=true;weddingMusic.volume=.40;syncMusic();envelopeFoley();envelopeGroup.classList.add('opening');cover.classList.add('opening-scene');setTimeout(()=>{glint();light()},dur(9710));setTimeout(()=>{swish(1.4,.024);beginJourney()},dur(11400))}
+function stopAutoLoop(){
+  clearTimeout(autoTimer);autoTimer=0;
+  if(autoFrame)cancelAnimationFrame(autoFrame);
+  autoFrame=0;lastTick=0;
+}
+function startAutoLoop(delay=0){
+  stopAutoLoop();
+  if(!autoEnabled||current===cover||document.hidden)return;
+  autoTimer=setTimeout(()=>{
+    if(!autoEnabled)return;
+    autoPosition=journey.scrollTop;lastTick=0;autoStarted=performance.now();readingUntil=0;
+    function tick(now){
+      if(!autoEnabled||document.hidden||current===cover){autoFrame=0;return;}
+      if(now<readingUntil){lastTick=now;autoFrame=requestAnimationFrame(tick);return;}
+      const dt=lastTick?Math.min(100,now-lastTick):0;
+      const ramp=Math.min(1,(now-autoStarted)/1800);
+      // Gentle continuous motion, about 38 seconds per viewport.
+      const velocity=Math.max(12,Math.min(26,journey.clientHeight/38));
+      const limit=Math.max(0,journey.scrollHeight-journey.clientHeight);
+      const nextPosition=Math.min(limit,autoPosition+velocity*dt/1000*(.17+.83*ramp));
+      for(const [page,wait] of [[details,10000],[locationPage,9500]]){
+        const target=Math.max(0,Math.min(limit,page.offsetTop+(page.offsetHeight-journey.clientHeight)*.5));
+        if(!readingPauses.has(page)&&autoPosition<target&&nextPosition>=target){readingPauses.add(page);readingUntil=now+wait;autoStarted=readingUntil;autoPosition=target;break;}
+      }
+      if(now>=readingUntil)autoPosition=nextPosition;
+      journey.scrollTop=autoPosition;lastTick=now;
+      if(autoPosition>=limit-.2){journey.scrollTop=limit;setAuto(false);autoLabel.textContent='تمرير تلقائي';return;}
+      autoFrame=requestAnimationFrame(tick);
+    }
+    autoFrame=requestAnimationFrame(tick);
+  },delay);
+}
+function setAuto(on,delay=0){
+  autoEnabled=!!on&&!reducedMotion&&current!==cover;
+  autoButton.setAttribute('aria-pressed',String(autoEnabled));
+  autoLabel.textContent=autoEnabled?'إيقاف التمرير':'استئناف التمرير';
+  autoIcon.textContent=autoEnabled?'Ⅱ':'▷';
+  if(autoEnabled){if(journey.scrollTop>=journey.scrollHeight-journey.clientHeight-1){autoEnabled=false;autoButton.setAttribute('aria-pressed','false');autoLabel.textContent='تمرير تلقائي';autoIcon.textContent='▷';return;}startAutoLoop(delay)}else stopAutoLoop();
+}
+autoButton.addEventListener('click',()=>setAuto(!autoEnabled));
+if(reducedMotion){autoButton.disabled=true;autoButton.title='التمرير التلقائي متوقف وفق تفضيلات تقليل الحركة';}
+function pauseForManual(){if(autoEnabled)setAuto(false)}
+for(const type of ['touchstart','wheel','pointerdown'])journey.addEventListener(type,pauseForManual,{passive:true});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stopAutoLoop();else if(autoEnabled)startAutoLoop(500)});
+function restart(){
+  if(current===cover||busy)return;
+  setAuto(false);stopAutoLoop();
+  for(const page of pages)page.classList.remove('active');
+  current=cover;stopEnvelopeFoley();syncWater();resetMusic();
+  journey.classList.remove('opened');journey.inert=true;journeyFlock.hidden=true;journeyFlock.classList.remove('active');autoButton.hidden=true;
+  journey.scrollTop=0;envelopeGroup.classList.remove('opening');cover.classList.remove('opening-scene','leaving');cinemaLight.classList.remove('play');openButton.disabled=false;cover.inert=false;cover.classList.add('active');
+}
+openButton.addEventListener('click',openEnvelope);
+document.getElementById('envelopeStage').addEventListener('click',openEnvelope);
+document.getElementById('restart').addEventListener('click',restart);
+let touchY=0;
+cover.addEventListener('touchstart',e=>{touchY=e.changedTouches[0].clientY},{passive:true});
+cover.addEventListener('touchend',e=>{if(!busy&&e.changedTouches[0].clientY-touchY<-65)openEnvelope()},{passive:true});
+document.addEventListener('keydown',e=>{
+  if(e.target instanceof HTMLElement&&e.target.closest('button,a,input'))return;
+  if(current===cover){if(e.key==='ArrowDown'||e.key==='PageDown'){e.preventDefault();openEnvelope()}return;}
+  if(['ArrowDown','ArrowUp','PageDown','PageUp','Home','End',' '].includes(e.key)){
+    pauseForManual();
+    const delta=e.key==='ArrowDown'?90:e.key==='ArrowUp'?-90:e.key==='PageUp'?-journey.clientHeight*.86:journey.clientHeight*.86;
+    e.preventDefault();
+    if(e.key==='Home'||e.key==='End')journey.scrollTo({top:e.key==='Home'?0:journey.scrollHeight,behavior:reducedMotion?'auto':'smooth'});
+    else journey.scrollBy({top:delta,behavior:reducedMotion?'auto':'smooth'});
+  }
+});
+const stars=[[9,22],[88,18],[12,80],[92,76],[33,11],[70,87],[5,44],[94,48],[19,64],[81,57],[27,20],[77,13],[15,8],[84,9]];
+for(const page of [cover,invitation,details,locationPage,closingPage])for(const [i,p]of stars.entries()){const star=document.createElement('span');star.className='sparkle';star.setAttribute('aria-hidden','true');star.textContent=i%3===0?'✦':'·';star.style.left=p[0]+'%';star.style.top=p[1]+'%';star.style.setProperty('--duration',(3.7+i*.36)+'s');star.style.setProperty('--delay',(-i*.63)+'s');star.style.setProperty('--open-delay',(i*.07)+'s');const dx=(p[0]-50)*.8;star.style.setProperty('--dx',dx+'vw');star.style.setProperty('--dx2',(dx*1.5)+'vw');page.appendChild(star)}
+
+// Wedding reception is explicitly at 11:00 PM Saudi time (UTC+3).
+const reception=Date.parse('2027-01-12T23:00:00+03:00');
+const clockElements=['days','hours','minutes','seconds'].map(id=>document.getElementById(id));
+function updateCountdown(now=Date.now()){
+  const remaining=Math.max(0,Math.floor((reception-now)/1000));
+  const values=[Math.floor(remaining/86400),Math.floor(remaining/3600)%24,Math.floor(remaining/60)%60,remaining%60];
+  clockElements.forEach((element,index)=>{const value=String(values[index]).padStart(2,'0');if(element.textContent!==value){element.textContent=value;if(current===locationPage&&!reducedMotion){element.classList.remove('tick');void element.offsetWidth;element.classList.add('tick')}}});
+  if(remaining===0)document.getElementById('countdownHeading').textContent='حلّ موعد الحفل';
+}
+updateCountdown();setInterval(updateCountdown,1000);
+</script>
+</body>
+</html>
